@@ -130,3 +130,35 @@ print("Kaydedildi: analysis/figures/03_faf_obezite.png")
 print("\nSınıf bazında ortalama FAF:")
 print(df.groupby("NObeyesdad")["FAF"].mean().reindex(sinif_sirasi).round(2))
 
+
+print("\n=== GRAFİK 4: SEBZE TÜKETİMİ (FCVC) VE OBEZİTE SINIFI ===")
+plt.figure(figsize=(11, 6))
+sns.boxplot(data=df, x="NObeyesdad", y="FCVC", order=sinif_sirasi, color="lightsteelblue")
+plt.title("Sebze Tüketim Sıklığı (FCVC) ve Obezite Sınıfı")
+plt.xlabel("Obezite sınıfı")
+plt.ylabel("FCVC (1 = hiç, 3 = her öğünde)")
+plt.xticks(rotation=30, ha="right")
+plt.tight_layout()
+plt.savefig(os.path.join(klasor, "04_fcvc_obezite.png"), dpi=150)
+plt.close()
+print("Kaydedildi: analysis/figures/04_fcvc_obezite.png")
+
+print("\nSınıf bazında ortalama FCVC:")
+print(df.groupby("NObeyesdad")["FCVC"].mean().reindex(sinif_sirasi).round(2))
+
+
+print("\n=== GRAFİK 5: SU TÜKETİMİ (CH2O) VE OBEZİTE SINIFI ===")
+plt.figure(figsize=(11, 6))
+sns.boxplot(data=df, x="NObeyesdad", y="CH2O", order=sinif_sirasi, color="lightsteelblue")
+plt.title("Günlük Su Tüketimi (CH2O) ve Obezite Sınıfı")
+plt.xlabel("Obezite sınıfı")
+plt.ylabel("CH2O (1 = günde 1 litreden az, 3 = 2 litreden fazla)")
+plt.xticks(rotation=30, ha="right")
+plt.tight_layout()
+plt.savefig(os.path.join(klasor, "05_ch2o_obezite.png"), dpi=150)
+plt.close()
+print("Kaydedildi: analysis/figures/05_ch2o_obezite.png")
+
+print("\nSınıf bazında ortalama CH2O:")
+print(df.groupby("NObeyesdad")["CH2O"].mean().reindex(sinif_sirasi).round(2))
+

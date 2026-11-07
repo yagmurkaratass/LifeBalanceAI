@@ -49,3 +49,18 @@
 - Düşüş düzenli değildir ve sınıflar arasında büyük örtüşme vardır; fiziksel aktivite tek başına obezite düzeyini belirlemez.
 - Bu ilişki neden-sonuç olarak yorumlanamaz; veri büyük oranda sentetiktir.
 
+
+
+### Grafik 4: Sebze Tüketimi (FCVC) ve Obezite Sınıfı (04_fcvc_obezite.png)
+- Sınıf bazında ortalama FCVC: Insufficient_Weight 2,48; Normal_Weight 2,33; Overweight_Level_I 2,26; Overweight_Level_II 2,26; Obesity_Type_I 2,19; Obesity_Type_II 2,39; Obesity_Type_III 3,00.
+- Sebze tüketimi ile obezite düzeyi arasında düzenli (tek yönlü) bir ilişki görülmemiştir; Obesity_Type_I'e kadar hafif düşüş, sonra yükseliş vardır.
+- Obesity_Type_III sınıfında kayıtların neredeyse tamamı FCVC = 3 değerini almıştır (kutu oluşmamıştır). Gerçek bir toplumda beklenmeyen bu durum, verinin sentetik üretiminin izi olabilir.
+- Obesity_Type_I sınıfında düşük sebze tüketimi bildiren uç değerler vardır.
+
+
+### Grafik 5: Su Tüketimi (CH2O) ve Obezite Sınıfı (05_ch2o_obezite.png)
+- Sınıf bazında ortalama CH2O: Insufficient_Weight 1,87; Normal_Weight 1,85; Overweight_Level_I 2,06; Overweight_Level_II 2,03; Obesity_Type_I 2,11; Obesity_Type_II 1,88; Obesity_Type_III 2,21.
+- Sınıflar arasındaki farklar küçüktür (1,85 ile 2,21 arası) ve su tüketimi ile obezite düzeyi arasında tutarlı bir ilişki görülmemiştir.
+- Kutular büyük oranda örtüşmektedir; su tüketimi tek başına obezite sınıfını ayırt etmemektedir. Obesity_Type_III sınıfında ortanca yaklaşık 2,4 ile en yüksektir.
+- Bu durum neden-sonuç olarak yorumlanamaz; veri büyük oranda sentetiktir.
+
