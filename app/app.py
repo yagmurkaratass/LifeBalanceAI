@@ -173,7 +173,6 @@ elif sayfa == "Model Karşılaştırma":
         "boy ve kilo kullanılan modelin yüksek doğruluğu tek başına başarı sayılmamalıdır."
     )
 
-
 # ---------- OBEZİTE DÜZEYİ TAHMİNİ ----------
 elif sayfa == "Obezite Düzeyi Tahmini":
     st.title("Obezite Düzeyi Tahmini")
@@ -183,19 +182,31 @@ elif sayfa == "Obezite Düzeyi Tahmini":
     )
     st.info("Tahmin modeli henüz uygulamaya bağlanmadı. Aşağıdaki form şimdilik yalnızca giriş alanlarını gösterir.")
 
+    # Ekranda Türkçe görünür, arka planda modelin beklediği İngilizce değer saklanır
+    CINSIYET = {"Female": "Kadın", "Male": "Erkek"}
+    EVET_HAYIR = {"yes": "Evet", "no": "Hayır"}
+    SIKLIK = {"no": "Hiç", "Sometimes": "Bazen", "Frequently": "Sık sık", "Always": "Her zaman"}
+    ULASIM = {
+        "Public_Transportation": "Toplu taşıma",
+        "Walking": "Yürüyerek",
+        "Automobile": "Otomobil",
+        "Motorbike": "Motosiklet",
+        "Bike": "Bisiklet",
+    }
+
     with st.form("tahmin_formu"):
         st.markdown("### Kişisel bilgiler")
         k1, k2, k3, k4 = st.columns(4)
-        cinsiyet = k1.selectbox("Cinsiyet", ["Female", "Male"])
+        cinsiyet = k1.selectbox("Cinsiyet", list(CINSIYET), format_func=CINSIYET.get)
         yas = k2.number_input("Yaş", min_value=14, max_value=61, value=22)
         boy = k3.number_input("Boy (metre)", min_value=1.40, max_value=2.00, value=1.70, step=0.01)
         kilo = k4.number_input("Kilo (kg)", min_value=39.0, max_value=173.0, value=70.0, step=0.5)
 
         st.markdown("### Beslenme alışkanlıkları")
         b1, b2, b3 = st.columns(3)
-        aile = b1.selectbox("Ailede fazla kilo öyküsü", ["yes", "no"])
-        favc = b2.selectbox("Yüksek kalorili yiyecekleri sık tüketme", ["yes", "no"])
-        caec = b3.selectbox("Öğün arası atıştırma", ["no", "Sometimes", "Frequently", "Always"])
+        aile = b1.selectbox("Ailede fazla kilo öyküsü", list(EVET_HAYIR), format_func=EVET_HAYIR.get)
+        favc = b2.selectbox("Yüksek kalorili yiyecekleri sık tüketme", list(EVET_HAYIR), format_func=EVET_HAYIR.get)
+        caec = b3.selectbox("Öğün arası atıştırma", list(SIKLIK), format_func=SIKLIK.get)
         b4, b5, b6 = st.columns(3)
         fcvc = b4.slider("Sebze tüketme sıklığı (1 = hiç, 3 = her öğünde)", 1.0, 3.0, 2.0, 0.5)
         ncp = b5.slider("Günlük ana öğün sayısı", 1.0, 4.0, 3.0, 0.5)
@@ -205,19 +216,17 @@ elif sayfa == "Obezite Düzeyi Tahmini":
         y1, y2, y3 = st.columns(3)
         faf = y1.slider("Fiziksel aktivite (0 = hiç, 3 = çok sık)", 0.0, 3.0, 1.0, 0.5)
         tue = y2.slider("Teknoloji cihazı kullanımı (0 = az, 2 = çok)", 0.0, 2.0, 1.0, 0.5)
-        mtrans = y3.selectbox(
-            "Ulaşım türü",
-            ["Public_Transportation", "Walking", "Automobile", "Motorbike", "Bike"],
-        )
+        mtrans = y3.selectbox("Ulaşım türü", list(ULASIM), format_func=ULASIM.get)
         y4, y5, y6 = st.columns(3)
-        smoke = y4.selectbox("Sigara kullanımı", ["no", "yes"])
-        scc = y5.selectbox("Kalori takibi yapma", ["no", "yes"])
-        calc = y6.selectbox("Alkol tüketimi", ["no", "Sometimes", "Frequently", "Always"])
+        smoke = y4.selectbox("Sigara kullanımı", list(EVET_HAYIR), index=1, format_func=EVET_HAYIR.get)
+        scc = y5.selectbox("Kalori takibi yapma", list(EVET_HAYIR), index=1, format_func=EVET_HAYIR.get)
+        calc = y6.selectbox("Alkol tüketimi", list(SIKLIK), format_func=SIKLIK.get)
 
         gonder = st.form_submit_button("Tahmin Et")
 
     if gonder:
-        st.error("Model henüz bağlanmadı, bu yüzden tahmin üretilemiyor. Yağmur'un modeli GitHub'a eklenince bağlanacak.")
+        st.error("Model henüz bağlanmadı, bu yüzden tahmin üretilemiyor.")
+        
 
 
 # ---------- DİĞER SAYFALAR (şimdilik boş) ----------
