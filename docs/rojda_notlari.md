@@ -64,3 +64,19 @@
 - Kutular büyük oranda örtüşmektedir; su tüketimi tek başına obezite sınıfını ayırt etmemektedir. Obesity_Type_III sınıfında ortanca yaklaşık 2,4 ile en yüksektir.
 - Bu durum neden-sonuç olarak yorumlanamaz; veri büyük oranda sentetiktir.
 
+
+
+## 7. Streamlit Arayüzü
+
+Arayüz Streamlit ile geliştirilmiş olup `app/app.py` dosyasındadır. Sol menüde beş sayfa bulunur:
+
+- **Ana Sayfa:** Proje tanıtımı, veri seti özeti (2.111 kayıt, 16 giriş özelliği, 7 sınıf), tıbbi teşhis aracı olmadığına dair uyarı ve bilimsel sınırlamalar.
+- **Veri Seti Bilgileri:** Sütunların anlamları ve türleri, veri kalitesi bulguları (0 eksik değer, 24 tekrar eden kayıt), sınıf dağılımı grafiği ve anket sütunlarındaki ondalıklı değerlere dair uyarı.
+- **Veri Analizi ve Grafikler:** Beş grafik ve her birinin yorumu. Grafikler `analysis/figures/` klasöründeki hazır görsellerden gösterilir, veri sayfada yeniden çizilmez.
+- **Model Karşılaştırma:** Model sonuçları henüz hazır olmadığı için yalnızca bilgilendirme metni vardır; hiçbir doğruluk değeri uydurulmamıştır.
+- **Obezite Düzeyi Tahmini:** Kullanıcı giriş formu hazırdır. Model bağlanana kadar tahmin üretilmez, sahte sonuç gösterilmez.
+
+### Tasarım kararları
+- Form seçenekleri ekranda Türkçe görünür, arka planda modelin beklediği veri seti değerleri (ör. yes, Female, Public_Transportation) korunur. Bunun için `format_func` kullanılmıştır.
+- Her tahmin ve model sayfasında uygulamanın tıbbi teşhis aracı olmadığı belirtilmiştir.
+- Model bağlantısı, model GitHub'a eklendikten sonra yapılacaktır.s
