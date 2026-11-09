@@ -1,5 +1,6 @@
 """Kaydedilmiş LifeBalance AI Pipeline'ı ile doğrulanmış tahmin üretir."""
 
+from copy import deepcopy
 from collections.abc import Mapping
 from pathlib import Path
 from typing import Any
@@ -48,7 +49,7 @@ def load_saved_pipeline(artifact_path: Path = ARTIFACT_PATH) -> Pipeline:
 def get_model_metadata() -> dict[str, Any]:
     """Streamlit formunu oluşturmak için modelin giriş şemasını döndürür."""
     pipeline = load_saved_pipeline()
-    return pipeline.model_metadata_.copy()
+    return deepcopy(pipeline.model_metadata_)
 
 
 def _prepare_input(
