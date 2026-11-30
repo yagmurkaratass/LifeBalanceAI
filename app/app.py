@@ -1,7 +1,14 @@
 # Streamlit arayüzü bu dosyada geliştirilecektir.
+import sys
+from pathlib import Path
+
 import streamlit as st
 
+# Proje ana klasörünü ekle, böylece "model" klasörü bulunabilir
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
 st.set_page_config(page_title="LifeBalance AI", layout="wide")
+
 
 # ---------- SOL MENÜ ----------
 st.sidebar.title("LifeBalance AI")
@@ -180,7 +187,12 @@ elif sayfa == "Obezite Düzeyi Tahmini":
         "Bu ekran bir tıbbi teşhis aracı değildir. Sonuçlar yalnızca ders projesi "
         "kapsamındaki makine öğrenmesi çalışmasını göstermek içindir."
     )
-    st.info("Tahmin modeli henüz uygulamaya bağlanmadı. Aşağıdaki form şimdilik yalnızca giriş alanlarını gösterir.")
+    
+    st.caption(
+        "Kullanılan model, uygulama entegrasyonu için hazırlanmış bir adaydır; "
+        "nihai bilimsel model değildir. Model boy ve kiloyu da kullanır."
+    )
+
 
     # Ekranda Türkçe görünür, arka planda modelin beklediği İngilizce değer saklanır
     CINSIYET = {"Female": "Kadın", "Male": "Erkek"}
@@ -224,14 +236,57 @@ elif sayfa == "Obezite Düzeyi Tahmini":
 
         gonder = st.form_submit_button("Tahmin Et")
 
-    if gonder:
-        st.error("Model henüz bağlanmadı, bu yüzden tahmin üretilemiyor.")
         
 
+    SINIF_TR = {
+        "Insufficient_Weight": "Yetersiz kilo",
+        "Normal_Weight": "Normal kilo",
+        "Overweight_Level_I": "Fazla kilolu (Seviye I)",
+        "Overweight_Level_II": "Fazla kilolu (Seviye II)",
+        "Obesity_Type_I": "Obezite Tip I",
+        "Obesity_Type_II": "Obezite Tip II",
+        "Obesity_Type_III": "Obezite Tip III",
+    }
 
+    if gonder:
+        girdi = {
+            "Gender": cinsiyet,
+            "Age": yas,
+            "Height": boy,
+            "Weight": kilo,
+            "family_history_with_overweight": aile,
+            "FAVC": favc,
+            "FCVC": fcvc,
+            "NCP": ncp,
+            "CAEC": caec,
+            "SMOKE": smoke,
+            "CH2O": ch2o,
+            "SCC": scc,
+            "FAF": faf,
+            "TUE": tue,
+            "CALC": calc,
+            "MTRANS": mtrans,
+        }
+        try:
+            from model.predict import predict_obesity
+
+            sonuc = predict_obesity(girdi)
+            st.success(f"Modelin tahmini: **{SINIF_TR.get(sonuc, sonuc)}**")
+            st.caption(
+                "Bu sonuç bir tıbbi teşhis değildir. Veri büyük oranda sentetiktir ve "
+                "sınıflar boy ile kilodan hesaplanan BKİ ile yakından ilişkilidir."
+            )
+        except Exception as hata:
+            st.error("Tahmin üretilemedi.")
+            st.code(str(hata))
+
+ 
 # ---------- DİĞER SAYFALAR (şimdilik boş) ----------
 
 else:
     st.title(sayfa)
     st.write("Bu sayfa henüz hazırlanmadı.")
+
+
+
 
