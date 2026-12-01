@@ -1,0 +1,22 @@
+﻿Scope,Class,Count,Scope Total
+Exact manual categorical profile,Insufficient_Weight,0,1
+Exact manual categorical profile,Normal_Weight,1,1
+Exact manual categorical profile,Obesity_Type_I,0,1
+Exact manual categorical profile,Obesity_Type_II,0,1
+Exact manual categorical profile,Obesity_Type_III,0,1
+Exact manual categorical profile,Overweight_Level_I,0,1
+Exact manual categorical profile,Overweight_Level_II,0,1
+Female and CAEC=no,Insufficient_Weight,3,12
+Female and CAEC=no,Normal_Weight,4,12
+Female and CAEC=no,Obesity_Type_I,0,12
+Female and CAEC=no,Obesity_Type_II,0,12
+Female and CAEC=no,Obesity_Type_III,0,12
+Female and CAEC=no,Overweight_Level_I,5,12
+Female and CAEC=no,Overweight_Level_II,0,12
+"Female, Height 1.65-1.75, Weight >=110",Insufficient_Weight,0,93
+"Female, Height 1.65-1.75, Weight >=110",Normal_Weight,0,93
+"Female, Height 1.65-1.75, Weight >=110",Obesity_Type_I,0,93
+"Female, Height 1.65-1.75, Weight >=110",Obesity_Type_II,0,93
+"Female, Height 1.65-1.75, Weight >=110",Obesity_Type_III,93,93
+"Female, Height 1.65-1.75, Weight >=110",Overweight_Level_I,0,93
+"Female, Height 1.65-1.75, Weight >=110",Overweight_Level_II,0,93

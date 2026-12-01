@@ -1,0 +1,15 @@
+﻿Split,Class,Count,Percent
+Train,Insufficient_Weight,218,12.914691943127963
+Train,Normal_Weight,229,13.566350710900474
+Train,Obesity_Type_I,281,16.64691943127962
+Train,Obesity_Type_II,237,14.040284360189572
+Train,Obesity_Type_III,259,15.343601895734595
+Train,Overweight_Level_I,232,13.744075829383887
+Train,Overweight_Level_II,232,13.744075829383887
+Test,Insufficient_Weight,54,12.76595744680851
+Test,Normal_Weight,58,13.711583924349883
+Test,Obesity_Type_I,70,16.548463356973993
+Test,Obesity_Type_II,60,14.184397163120568
+Test,Obesity_Type_III,65,15.36643026004728
+Test,Overweight_Level_I,58,13.711583924349883
+Test,Overweight_Level_II,58,13.711583924349883

@@ -1,0 +1,19 @@
+﻿Model,Weight,Height,BMI,Prediction
+Current artifact - baseline RF,45,1.7,15.570934256055365,Insufficient_Weight
+Optimized Logistic Regression,45,1.7,15.570934256055365,Insufficient_Weight
+Optimized Random Forest,45,1.7,15.570934256055365,Insufficient_Weight
+Current artifact - baseline RF,80,1.7,27.68166089965398,Overweight_Level_II
+Optimized Logistic Regression,80,1.7,27.68166089965398,Overweight_Level_II
+Optimized Random Forest,80,1.7,27.68166089965398,Overweight_Level_II
+Current artifact - baseline RF,95,1.7,32.871972318339104,Obesity_Type_I
+Optimized Logistic Regression,95,1.7,32.871972318339104,Obesity_Type_I
+Optimized Random Forest,95,1.7,32.871972318339104,Obesity_Type_I
+Current artifact - baseline RF,110,1.7,38.062283737024224,Obesity_Type_I
+Optimized Logistic Regression,110,1.7,38.062283737024224,Obesity_Type_II
+Optimized Random Forest,110,1.7,38.062283737024224,Obesity_Type_III
+Current artifact - baseline RF,130,1.7,44.98269896193772,Obesity_Type_I
+Optimized Logistic Regression,130,1.7,44.98269896193772,Obesity_Type_II
+Optimized Random Forest,130,1.7,44.98269896193772,Obesity_Type_III
+Current artifact - baseline RF,170,1.7,58.82352941176471,Obesity_Type_I
+Optimized Logistic Regression,170,1.7,58.82352941176471,Obesity_Type_II
+Optimized Random Forest,170,1.7,58.82352941176471,Obesity_Type_III

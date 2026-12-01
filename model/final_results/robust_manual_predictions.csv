@@ -1,0 +1,19 @@
+﻿Model,Weight,Height,BMI,Prediction
+Current application artifact,45,1.7,15.570934256055365,Insufficient_Weight
+Robust winner: Duplicate-aware - all 16 features,45,1.7,15.570934256055365,Insufficient_Weight
+Robust winner: Duplicate-aware - no Height/Weight,45,1.7,15.570934256055365,Normal_Weight
+Current application artifact,80,1.7,27.68166089965398,Overweight_Level_II
+Robust winner: Duplicate-aware - all 16 features,80,1.7,27.68166089965398,Overweight_Level_II
+Robust winner: Duplicate-aware - no Height/Weight,80,1.7,27.68166089965398,Normal_Weight
+Current application artifact,95,1.7,32.871972318339104,Obesity_Type_I
+Robust winner: Duplicate-aware - all 16 features,95,1.7,32.871972318339104,Obesity_Type_I
+Robust winner: Duplicate-aware - no Height/Weight,95,1.7,32.871972318339104,Normal_Weight
+Current application artifact,110,1.7,38.062283737024224,Obesity_Type_I
+Robust winner: Duplicate-aware - all 16 features,110,1.7,38.062283737024224,Obesity_Type_II
+Robust winner: Duplicate-aware - no Height/Weight,110,1.7,38.062283737024224,Normal_Weight
+Current application artifact,130,1.7,44.98269896193772,Obesity_Type_I
+Robust winner: Duplicate-aware - all 16 features,130,1.7,44.98269896193772,Obesity_Type_II
+Robust winner: Duplicate-aware - no Height/Weight,130,1.7,44.98269896193772,Normal_Weight
+Current application artifact,170,1.7,58.82352941176471,Obesity_Type_I
+Robust winner: Duplicate-aware - all 16 features,170,1.7,58.82352941176471,Obesity_Type_II
+Robust winner: Duplicate-aware - no Height/Weight,170,1.7,58.82352941176471,Normal_Weight

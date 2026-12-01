@@ -2,10 +2,14 @@
 import sys
 from pathlib import Path
 
+import pandas as pd
 import streamlit as st
 
 # Proje ana klasörünü ekle, böylece "model" klasörü bulunabilir
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(PROJECT_ROOT))
+
+from model.predict import get_model_metadata, predict_obesity
 
 st.set_page_config(page_title="LifeBalance AI", layout="wide")
 
@@ -84,7 +88,7 @@ elif sayfa == "Veri Seti Bilgileri":
             "Kategorik", "Kategorik", "Kategorik (hedef)",
         ],
     }
-    st.dataframe(sutun_tablosu, use_container_width=True, hide_index=True)
+    st.dataframe(sutun_tablosu, width="stretch", hide_index=True)
 
     st.markdown("### Veri kalitesi bulguları")
     k1, k2, k3 = st.columns(3)
@@ -93,7 +97,7 @@ elif sayfa == "Veri Seti Bilgileri":
     k3.metric("Kayıt sayısı", "2.111")
 
     st.markdown("### Obezite sınıflarının dağılımı")
-    st.image("analysis/figures/01_sinif_dagilimi.png", use_container_width=True)
+    st.image("analysis/figures/01_sinif_dagilimi.png", width="stretch")
     st.write(
         "Sınıflar 272 ile 351 kayıt arasında değişir ve dengelidir. "
         "Gerçek toplumda sınıfların bu kadar eşit olması beklenmez; "
@@ -116,21 +120,21 @@ elif sayfa == "Veri Analizi ve Grafikler":
     )
 
     st.markdown("### 1. Obezite sınıflarının dağılımı")
-    st.image("analysis/figures/01_sinif_dagilimi.png", use_container_width=True)
+    st.image("analysis/figures/01_sinif_dagilimi.png", width="stretch")
     st.write(
         "Sınıflar 272 ile 351 kayıt arasındadır ve dengelidir. "
         "Gerçek toplumda böyle eşit dağılım beklenmez; bu verinin sentetik üretiminden kaynaklanır."
     )
 
     st.markdown("### 2. Yaş dağılımı")
-    st.image("analysis/figures/02_yas_dagilimi.png", use_container_width=True)
+    st.image("analysis/figures/02_yas_dagilimi.png", width="stretch")
     st.write(
         "Dağılım sağa çarpıktır. Kayıtların çoğu 18-26 yaş arasındadır, ortanca yaş 22,8'dir. "
         "Veri genç yetişkinleri temsil ettiği için sonuçlar tüm topluma genellenmemelidir."
     )
 
     st.markdown("### 3. Fiziksel aktivite (FAF) ve obezite sınıfı")
-    st.image("analysis/figures/03_faf_obezite.png", use_container_width=True)
+    st.image("analysis/figures/03_faf_obezite.png", width="stretch")
     st.write(
         "Obezite düzeyi arttıkça fiziksel aktivite azalma eğilimindedir; en düşük değer "
         "Obesity_Type_III sınıfındadır. Ancak sınıflar arasında büyük örtüşme vardır ve "
@@ -138,7 +142,7 @@ elif sayfa == "Veri Analizi ve Grafikler":
     )
 
     st.markdown("### 4. Sebze tüketimi (FCVC) ve obezite sınıfı")
-    st.image("analysis/figures/04_fcvc_obezite.png", use_container_width=True)
+    st.image("analysis/figures/04_fcvc_obezite.png", width="stretch")
     st.write(
         "Sebze tüketimi ile obezite arasında düzenli bir ilişki görülmemiştir. "
         "Obesity_Type_III sınıfında neredeyse tüm kayıtlar FCVC = 3 değerindedir; "
@@ -146,7 +150,7 @@ elif sayfa == "Veri Analizi ve Grafikler":
     )
 
     st.markdown("### 5. Su tüketimi (CH2O) ve obezite sınıfı")
-    st.image("analysis/figures/05_ch2o_obezite.png", use_container_width=True)
+    st.image("analysis/figures/05_ch2o_obezite.png", width="stretch")
     st.write(
         "Sınıflar arasındaki farklar küçüktür ve kutular büyük oranda örtüşür; "
         "su tüketimi ile obezite düzeyi arasında tutarlı bir ilişki görülmemiştir."
@@ -163,21 +167,75 @@ elif sayfa == "Veri Analizi ve Grafikler":
 # ---------- MODEL KARŞILAŞTIRMA ----------
 elif sayfa == "Model Karşılaştırma":
     st.title("Model Karşılaştırma")
-    st.info(
-        "Model sonuçları henüz hazır değildir. Modeller eğitilip sonuçlar "
-        "GitHub'a eklendiğinde bu sayfada gösterilecektir."
+    st.write(
+        "Aşağıdaki sonuçlar, tamamen aynı kayıtlar temizlendikten sonra grup duyarlı "
+        "nested çapraz doğrulama ile elde edilen gerçek sonuçlardır."
     )
 
-    st.markdown("### Bu sayfada gösterilecekler")
-    st.write(
-        "- Karşılaştırılacak modeller: Logistic Regression, Decision Tree, Random Forest\n"
-        "- Ölçütler: doğruluk (accuracy), macro F1 ve confusion matrix\n"
-        "- İki deney: boy ve kilo kullanılarak, boy ve kilo kullanılmadan"
-    )
+    sonuc_yolu = PROJECT_ROOT / "model" / "final_results" / "robust_nested_summary.csv"
+    try:
+        sonuclar = pd.read_csv(sonuc_yolu)
+        deney_adlari = {
+            "Duplicate-aware - all 16 features": "Boy/kilo dahil (16 özellik)",
+            "Duplicate-aware - no Height/Weight": "Boy/kilo hariç (14 özellik)",
+        }
+        gorunum = sonuclar[
+            [
+                "Experiment", "Model", "Mean Accuracy", "Accuracy Std",
+                "Mean Macro Precision", "Mean Macro Recall", "Mean Macro F1", "Macro F1 Std",
+            ]
+        ].copy()
+        gorunum["Experiment"] = gorunum["Experiment"].map(deney_adlari)
+        gorunum = gorunum.rename(
+            columns={
+                "Experiment": "Deney",
+                "Model": "Model",
+                "Mean Accuracy": "Accuracy (ortalama)",
+                "Accuracy Std": "Accuracy (std)",
+                "Mean Macro Precision": "Macro Precision",
+                "Mean Macro Recall": "Macro Recall",
+                "Mean Macro F1": "Macro F1 (ortalama)",
+                "Macro F1 Std": "Macro F1 (std)",
+            }
+        )
+        metrik_sutunlari = [sutun for sutun in gorunum.columns if sutun not in {"Deney", "Model"}]
+        gorunum[metrik_sutunlari] = gorunum[metrik_sutunlari].round(4)
+
+        st.markdown("### Duplicate-aware nested CV sonuçları")
+        st.dataframe(gorunum, width="stretch", hide_index=True)
+
+        grafik_verisi = sonuclar.copy()
+        grafik_verisi["Deney"] = grafik_verisi["Experiment"].map(deney_adlari)
+        g1, g2 = st.columns(2)
+        with g1:
+            st.markdown("#### Ortalama Accuracy")
+            accuracy_grafik = grafik_verisi.pivot(
+                index="Model", columns="Deney", values="Mean Accuracy"
+            )
+            st.bar_chart(accuracy_grafik, y_label="Accuracy", x_label="Model")
+        with g2:
+            st.markdown("#### Ortalama Macro F1")
+            f1_grafik = grafik_verisi.pivot(
+                index="Model", columns="Deney", values="Mean Macro F1"
+            )
+            st.bar_chart(f1_grafik, y_label="Macro F1", x_label="Model")
+
+        en_iyi = sonuclar.loc[
+            sonuclar["Experiment"].eq("Duplicate-aware - all 16 features"),
+        ].sort_values("Mean Macro F1", ascending=False).iloc[0]
+        st.success(
+            f"16 özellikli deneyde en yüksek ortalama Macro F1: "
+            f"{en_iyi['Model']} (%{en_iyi['Mean Macro F1'] * 100:.2f})."
+        )
+    except (FileNotFoundError, KeyError, pd.errors.ParserError) as hata:
+        st.error("Model karşılaştırma sonuçları okunamadı.")
+        st.code(str(hata))
 
     st.warning(
         "Obezite sınıfları boy ve kilodan hesaplanan BKİ ile yakından ilişkili olduğu için, "
-        "boy ve kilo kullanılan modelin yüksek doğruluğu tek başına başarı sayılmamalıdır."
+        "boy ve kilo kullanılan modelin yüksek doğruluğu tek başına başarı sayılmamalıdır. "
+        "Bu değerler iç doğrulama sonucudur; harici klinik doğrulama değildir. Veri setinin "
+        "büyük bölümü sentetiktir."
     )
 
 # ---------- OBEZİTE DÜZEYİ TAHMİNİ ----------
@@ -188,9 +246,16 @@ elif sayfa == "Obezite Düzeyi Tahmini":
         "kapsamındaki makine öğrenmesi çalışmasını göstermek içindir."
     )
     
+    try:
+        metadata = get_model_metadata()
+    except Exception as hata:
+        st.error("Nihai model bilgileri yüklenemedi. Tahmin ekranı kullanılamıyor.")
+        st.code(str(hata))
+        st.stop()
+
     st.caption(
-        "Kullanılan model, uygulama entegrasyonu için hazırlanmış bir adaydır; "
-        "nihai bilimsel model değildir. Model boy ve kiloyu da kullanır."
+        f"Kullanılan nihai uygulama modeli: **{metadata['model_name']}**. "
+        "Model boy ve kilo dahil 16 giriş özelliğini kullanır."
     )
 
 
@@ -206,37 +271,82 @@ elif sayfa == "Obezite Düzeyi Tahmini":
         "Bike": "Bisiklet",
     }
 
-    with st.form("tahmin_formu"):
-        st.markdown("### Kişisel bilgiler")
-        k1, k2, k3, k4 = st.columns(4)
-        cinsiyet = k1.selectbox("Cinsiyet", list(CINSIYET), format_func=CINSIYET.get)
-        yas = k2.number_input("Yaş", min_value=14, max_value=61, value=22)
-        boy = k3.number_input("Boy (metre)", min_value=1.40, max_value=2.00, value=1.70, step=0.01)
-        kilo = k4.number_input("Kilo (kg)", min_value=39.0, max_value=173.0, value=70.0, step=0.5)
+    secenekler = metadata["categorical_options"]
+    sinirlar = metadata["numeric_bounds"]
 
-        st.markdown("### Beslenme alışkanlıkları")
-        b1, b2, b3 = st.columns(3)
-        aile = b1.selectbox("Ailede fazla kilo öyküsü", list(EVET_HAYIR), format_func=EVET_HAYIR.get)
-        favc = b2.selectbox("Yüksek kalorili yiyecekleri sık tüketme", list(EVET_HAYIR), format_func=EVET_HAYIR.get)
-        caec = b3.selectbox("Öğün arası atıştırma", list(SIKLIK), format_func=SIKLIK.get)
-        b4, b5, b6 = st.columns(3)
-        fcvc = b4.slider("Sebze tüketme sıklığı (1 = hiç, 3 = her öğünde)", 1.0, 3.0, 2.0, 0.5)
-        ncp = b5.slider("Günlük ana öğün sayısı", 1.0, 4.0, 3.0, 0.5)
-        ch2o = b6.slider("Günlük su tüketimi (1 = az, 3 = çok)", 1.0, 3.0, 2.0, 0.5)
+    st.markdown("### Kişisel bilgiler")
+    k1, k2, k3, k4 = st.columns(4)
+    cinsiyet = k1.selectbox(
+        "Cinsiyet", secenekler["Gender"], format_func=lambda x: CINSIYET.get(x, x), key="gender"
+    )
+    yas = k2.number_input(
+        "Yaş", value=22, step=1, key="age",
+        help=f"Temiz eğitim aralığı: {sinirlar['Age']['min']:g}–{sinirlar['Age']['max']:g}",
+    )
+    boy = k3.number_input(
+        "Boy (metre)", value=1.70, step=0.01, key="height",
+        help=f"Temiz eğitim aralığı: {sinirlar['Height']['min']:g}–{sinirlar['Height']['max']:g}",
+    )
+    kilo = k4.number_input(
+        "Kilo (kg)", value=70.0, step=0.5, key="weight",
+        help=f"Temiz eğitim aralığı: {sinirlar['Weight']['min']:g}–{sinirlar['Weight']['max']:g}",
+    )
 
-        st.markdown("### Yaşam tarzı")
-        y1, y2, y3 = st.columns(3)
-        faf = y1.slider("Fiziksel aktivite (0 = hiç, 3 = çok sık)", 0.0, 3.0, 1.0, 0.5)
-        tue = y2.slider("Teknoloji cihazı kullanımı (0 = az, 2 = çok)", 0.0, 2.0, 1.0, 0.5)
-        mtrans = y3.selectbox("Ulaşım türü", list(ULASIM), format_func=ULASIM.get)
-        y4, y5, y6 = st.columns(3)
-        smoke = y4.selectbox("Sigara kullanımı", list(EVET_HAYIR), index=1, format_func=EVET_HAYIR.get)
-        scc = y5.selectbox("Kalori takibi yapma", list(EVET_HAYIR), index=1, format_func=EVET_HAYIR.get)
-        calc = y6.selectbox("Alkol tüketimi", list(SIKLIK), format_func=SIKLIK.get)
+    st.markdown("### Beslenme alışkanlıkları")
+    b1, b2, b3 = st.columns(3)
+    aile = b1.selectbox(
+        "Ailede fazla kilo öyküsü", secenekler["family_history_with_overweight"],
+        format_func=lambda x: EVET_HAYIR.get(x, x), key="family_history"
+    )
+    favc = b2.selectbox(
+        "Yüksek kalorili yiyecekleri sık tüketme", secenekler["FAVC"],
+        format_func=lambda x: EVET_HAYIR.get(x, x), key="favc"
+    )
+    caec = b3.selectbox(
+        "Öğün arası atıştırma", secenekler["CAEC"],
+        format_func=lambda x: SIKLIK.get(x, x), key="caec"
+    )
+    b4, b5, b6 = st.columns(3)
+    fcvc = b4.slider(
+        "Sebze tüketme sıklığı (1 = hiç, 3 = her öğünde)",
+        float(sinirlar["FCVC"]["min"]), float(sinirlar["FCVC"]["max"]), 2.0, 0.5, key="fcvc"
+    )
+    ncp = b5.slider(
+        "Günlük ana öğün sayısı", float(sinirlar["NCP"]["min"]),
+        float(sinirlar["NCP"]["max"]), 3.0, 0.5, key="ncp"
+    )
+    ch2o = b6.slider(
+        "Günlük su tüketimi (1 = az, 3 = çok)", float(sinirlar["CH2O"]["min"]),
+        float(sinirlar["CH2O"]["max"]), 2.0, 0.5, key="ch2o"
+    )
 
-        gonder = st.form_submit_button("Tahmin Et")
-
-        
+    st.markdown("### Yaşam tarzı")
+    y1, y2, y3 = st.columns(3)
+    faf = y1.slider(
+        "Fiziksel aktivite (0 = hiç, 3 = çok sık)", float(sinirlar["FAF"]["min"]),
+        float(sinirlar["FAF"]["max"]), 1.0, 0.5, key="faf"
+    )
+    tue = y2.slider(
+        "Teknoloji cihazı kullanımı (0 = az, 2 = çok)", float(sinirlar["TUE"]["min"]),
+        float(sinirlar["TUE"]["max"]), 1.0, 0.5, key="tue"
+    )
+    mtrans = y3.selectbox(
+        "Ulaşım türü", secenekler["MTRANS"],
+        format_func=lambda x: ULASIM.get(x, x), key="mtrans"
+    )
+    y4, y5, y6 = st.columns(3)
+    smoke = y4.selectbox(
+        "Sigara kullanımı", secenekler["SMOKE"],
+        format_func=lambda x: EVET_HAYIR.get(x, x), key="smoke"
+    )
+    scc = y5.selectbox(
+        "Kalori takibi yapma", secenekler["SCC"],
+        format_func=lambda x: EVET_HAYIR.get(x, x), key="scc"
+    )
+    calc = y6.selectbox(
+        "Alkol tüketimi", secenekler["CALC"],
+        format_func=lambda x: SIKLIK.get(x, x), key="calc"
+    )
 
     SINIF_TR = {
         "Insufficient_Weight": "Yetersiz kilo",
@@ -248,37 +358,91 @@ elif sayfa == "Obezite Düzeyi Tahmini":
         "Obesity_Type_III": "Obezite Tip III",
     }
 
-    if gonder:
-        girdi = {
-            "Gender": cinsiyet,
-            "Age": yas,
-            "Height": boy,
-            "Weight": kilo,
-            "family_history_with_overweight": aile,
-            "FAVC": favc,
-            "FCVC": fcvc,
-            "NCP": ncp,
-            "CAEC": caec,
-            "SMOKE": smoke,
-            "CH2O": ch2o,
-            "SCC": scc,
-            "FAF": faf,
-            "TUE": tue,
-            "CALC": calc,
-            "MTRANS": mtrans,
-        }
-        try:
-            from model.predict import predict_obesity
+    girdi = {
+        "Gender": cinsiyet,
+        "Age": yas,
+        "Height": boy,
+        "Weight": kilo,
+        "family_history_with_overweight": aile,
+        "FAVC": favc,
+        "FCVC": fcvc,
+        "NCP": ncp,
+        "CAEC": caec,
+        "SMOKE": smoke,
+        "CH2O": ch2o,
+        "SCC": scc,
+        "FAF": faf,
+        "TUE": tue,
+        "CALC": calc,
+        "MTRANS": mtrans,
+    }
+    girdi_imzasi = tuple(girdi[alan] for alan in metadata["feature_names"])
 
+    alan_etiketleri = {
+        "Age": "Yaş", "Height": "Boy", "Weight": "Kilo", "FCVC": "Sebze tüketimi",
+        "NCP": "Ana öğün sayısı", "CH2O": "Su tüketimi",
+        "FAF": "Fiziksel aktivite", "TUE": "Teknoloji kullanımı",
+    }
+    sinir_hatalari = []
+    for alan, limit in sinirlar.items():
+        deger = float(girdi[alan])
+        if deger < float(limit["min"]) or deger > float(limit["max"]):
+            sinir_hatalari.append(
+                f"{alan_etiketleri[alan]} {limit['min']:g} ile {limit['max']:g} arasında olmalıdır "
+                f"(girilen: {deger:g})."
+            )
+
+    if sinir_hatalari:
+        st.error("Geçersiz giriş: " + " ".join(sinir_hatalari))
+
+    if not sinir_hatalari:
+        bki = kilo / (boy ** 2)
+        st.metric("Hesaplanan BKİ (referans)", f"{bki:.1f}")
+        if yas >= 18:
+            if bki < 18.5:
+                bki_aciklamasi = "düşük kilolu"
+            elif bki < 25:
+                bki_aciklamasi = "normal aralık"
+            elif bki < 30:
+                bki_aciklamasi = "fazla kilolu"
+            else:
+                bki_aciklamasi = "obezite aralığı"
+            st.caption(
+                f"Yetişkin BKİ referansına göre: {bki_aciklamasi}. Bu bilgi model tahmininden "
+                "ayrıdır ve model sonucunu değiştirmez."
+            )
+        else:
+            st.caption(
+                "18 yaş altında yetişkin BKİ sınıflandırması uygulanmaz. "
+                "BKİ yalnızca sayısal referans olarak gösterilir."
+            )
+
+    if st.session_state.get("prediction_signature") != girdi_imzasi:
+        st.session_state.pop("prediction_result", None)
+        st.session_state.pop("prediction_signature", None)
+
+    if st.button("Tahmin Et", type="primary", disabled=bool(sinir_hatalari)):
+        st.session_state.pop("prediction_result", None)
+        st.session_state.pop("prediction_signature", None)
+        try:
             sonuc = predict_obesity(girdi)
+            st.session_state["prediction_result"] = sonuc
+            st.session_state["prediction_signature"] = girdi_imzasi
+        except (TypeError, ValueError) as hata:
+            st.error(f"Girdi doğrulanamadı: {hata}")
+        except (FileNotFoundError, OSError) as hata:
+            st.error(f"Model dosyası yüklenemedi: {hata}")
+        except Exception as hata:
+            st.error(f"Beklenmeyen bir tahmin hatası oluştu: {hata}")
+
+    if st.session_state.get("prediction_signature") == girdi_imzasi:
+        sonuc = st.session_state.get("prediction_result")
+        if sonuc is not None:
             st.success(f"Modelin tahmini: **{SINIF_TR.get(sonuc, sonuc)}**")
             st.caption(
                 "Bu sonuç bir tıbbi teşhis değildir. Veri büyük oranda sentetiktir ve "
                 "sınıflar boy ile kilodan hesaplanan BKİ ile yakından ilişkilidir."
             )
-        except Exception as hata:
-            st.error("Tahmin üretilemedi.")
-            st.code(str(hata))
 
  
 # ---------- DİĞER SAYFALAR (şimdilik boş) ----------

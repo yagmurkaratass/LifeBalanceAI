@@ -1,0 +1,31 @@
+﻿Experiment,Model,Outer Fold,Outer Shared Groups,Maximum Inner Shared Groups
+Duplicate-aware - all 16 features,Logistic Regression,1,0,0
+Duplicate-aware - all 16 features,Logistic Regression,2,0,0
+Duplicate-aware - all 16 features,Logistic Regression,3,0,0
+Duplicate-aware - all 16 features,Logistic Regression,4,0,0
+Duplicate-aware - all 16 features,Logistic Regression,5,0,0
+Duplicate-aware - all 16 features,Decision Tree,1,0,0
+Duplicate-aware - all 16 features,Decision Tree,2,0,0
+Duplicate-aware - all 16 features,Decision Tree,3,0,0
+Duplicate-aware - all 16 features,Decision Tree,4,0,0
+Duplicate-aware - all 16 features,Decision Tree,5,0,0
+Duplicate-aware - all 16 features,Random Forest,1,0,0
+Duplicate-aware - all 16 features,Random Forest,2,0,0
+Duplicate-aware - all 16 features,Random Forest,3,0,0
+Duplicate-aware - all 16 features,Random Forest,4,0,0
+Duplicate-aware - all 16 features,Random Forest,5,0,0
+Duplicate-aware - no Height/Weight,Logistic Regression,1,0,0
+Duplicate-aware - no Height/Weight,Logistic Regression,2,0,0
+Duplicate-aware - no Height/Weight,Logistic Regression,3,0,0
+Duplicate-aware - no Height/Weight,Logistic Regression,4,0,0
+Duplicate-aware - no Height/Weight,Logistic Regression,5,0,0
+Duplicate-aware - no Height/Weight,Decision Tree,1,0,0
+Duplicate-aware - no Height/Weight,Decision Tree,2,0,0
+Duplicate-aware - no Height/Weight,Decision Tree,3,0,0
+Duplicate-aware - no Height/Weight,Decision Tree,4,0,0
+Duplicate-aware - no Height/Weight,Decision Tree,5,0,0
+Duplicate-aware - no Height/Weight,Random Forest,1,0,0
+Duplicate-aware - no Height/Weight,Random Forest,2,0,0
+Duplicate-aware - no Height/Weight,Random Forest,3,0,0
+Duplicate-aware - no Height/Weight,Random Forest,4,0,0
+Duplicate-aware - no Height/Weight,Random Forest,5,0,0

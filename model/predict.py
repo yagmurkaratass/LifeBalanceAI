@@ -1,7 +1,7 @@
-"""Kaydedilmiş LifeBalance AI Pipeline'ı ile doğrulanmış tahmin üretir."""
+"""Nihai LifeBalance AI Pipeline'ı ile doğrulanmış tahmin üretir."""
 
-from copy import deepcopy
 from collections.abc import Mapping
+from copy import deepcopy
 from pathlib import Path
 from typing import Any
 
@@ -18,6 +18,11 @@ except ImportError:
 
 
 ARTIFACT_PATH = (
+    Path(__file__).resolve().parent
+    / "artifacts"
+    / "logistic_regression_pipeline.joblib"
+)
+LEGACY_ARTIFACT_PATH = (
     Path(__file__).resolve().parent / "artifacts" / "random_forest_pipeline.joblib"
 )
 _loaded_pipeline: Pipeline | None = None
@@ -32,7 +37,7 @@ def load_saved_pipeline(artifact_path: Path = ARTIFACT_PATH) -> Pipeline:
     if not artifact_path.is_file():
         raise FileNotFoundError(
             f"Model artifact'ı bulunamadı: {artifact_path}. "
-            "Önce 'python model/train.py --save-candidate' komutunu çalıştırın."
+            "Önce 'python model/final_model.py' komutunu çalıştırın."
         )
 
     pipeline = joblib.load(artifact_path)
@@ -82,6 +87,16 @@ def _prepare_input(
         if converted.isna().any() or not np.isfinite(converted.to_numpy()).all():
             raise ValueError(f"'{column}' alanı geçerli ve boş olmayan sayısal değer olmalıdır.")
         frame[column] = converted.astype(float)
+        bounds = metadata.get("numeric_bounds", {}).get(column)
+        if bounds is not None:
+            value = float(frame.at[0, column])
+            minimum = float(bounds["min"])
+            maximum = float(bounds["max"])
+            if value < minimum or value > maximum:
+                raise ValueError(
+                    f"'{column}' alanı temiz eğitim aralığında olmalıdır: "
+                    f"{minimum:g} ile {maximum:g} (dahil). Alınan değer: {value:g}."
+                )
 
     for column in metadata["categorical_features"]:
         if frame[column].isna().any() or frame[column].astype(str).str.strip().eq("").any():

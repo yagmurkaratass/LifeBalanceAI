@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="515.5848pt" height="271.290781pt" viewBox="0 0 515.5848 271.290781" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T19:32:07.163304</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 271.290781
+L 515.5848 271.290781
+L 515.5848 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 57.126909 205.376797
+L 508.3848 205.376797
+L 508.3848 27.400781
+L 57.126909 27.400781
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="129.6833" y="220.955547" transform="rotate(-0 129.6833 220.955547)">Logistic Regression</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="282.755855" y="220.955547" transform="rotate(-0 282.755855 220.955547)">Decision Tree</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="435.828409" y="220.955547" transform="rotate(-0 435.828409 220.955547)">Random Forest</text>
+     </g>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="282.755855" y="233.716016" transform="rotate(-0 282.755855 233.716016)">Algoritma</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1">
+      <path d="M 57.126909 205.376797
+L 508.3848 205.376797
+" clip-path="url(#pacc65901b7)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.75; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="47.626909" y="208.415859" transform="rotate(-0 47.626909 208.415859)">50%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2">
+      <path d="M 57.126909 171.15064
+L 508.3848 171.15064
+" clip-path="url(#pacc65901b7)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.75; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="47.626909" y="174.189703" transform="rotate(-0 47.626909 174.189703)">60%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3">
+      <path d="M 57.126909 136.924483
+L 508.3848 136.924483
+" clip-path="url(#pacc65901b7)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.75; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="47.626909" y="139.963546" transform="rotate(-0 47.626909 139.963546)">70%</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4">
+      <path d="M 57.126909 102.698326
+L 508.3848 102.698326
+" clip-path="url(#pacc65901b7)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.75; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="47.626909" y="105.737389" transform="rotate(-0 47.626909 105.737389)">80%</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5">
+      <path d="M 57.126909 68.472169
+L 508.3848 68.472169
+" clip-path="url(#pacc65901b7)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.75; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="47.626909" y="71.511232" transform="rotate(-0 47.626909 71.511232)">90%</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6">
+      <path d="M 57.126909 34.246013
+L 508.3848 34.246013
+" clip-path="url(#pacc65901b7)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.75; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="47.626909" y="37.285075" transform="rotate(-0 47.626909 37.285075)">100%</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="18.59355" y="116.388789" transform="rotate(-90 18.59355 116.388789)">Ortalama Makro F1</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 77.638632 376.507581
+L 129.6833 376.507581
+L 129.6833 47.791944
+L 77.638632 47.791944
+z
+" clip-path="url(#pacc65901b7)" style="fill: #233b50; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 230.711186 376.507581
+L 282.755855 376.507581
+L 282.755855 53.950474
+L 230.711186 53.950474
+z
+" clip-path="url(#pacc65901b7)" style="fill: #233b50; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 383.783741 376.507581
+L 435.828409 376.507581
+L 435.828409 52.320627
+L 383.783741 52.320627
+z
+" clip-path="url(#pacc65901b7)" style="fill: #233b50; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 129.6833 376.507581
+L 181.727969 376.507581
+L 181.727969 174.996279
+L 129.6833 174.996279
+z
+" clip-path="url(#pacc65901b7)" style="fill: #a5793f; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 282.755855 376.507581
+L 334.800523 376.507581
+L 334.800523 127.649071
+L 282.755855 127.649071
+z
+" clip-path="url(#pacc65901b7)" style="fill: #a5793f; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 435.828409 376.507581
+L 487.873078 376.507581
+L 487.873078 87.338107
+L 435.828409 87.338107
+z
+" clip-path="url(#pacc65901b7)" style="fill: #a5793f; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 57.126909 205.376797
+L 57.126909 27.400781
+" style="fill: none; stroke: #555555; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 57.126909 205.376797
+L 508.3848 205.376797
+" style="fill: none; stroke: #555555; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="103.660966" y="42.990186" transform="rotate(-0 103.660966 42.990186)">%96.0</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="256.73352" y="49.148716" transform="rotate(-0 256.73352 49.148716)">%94.2</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="409.806075" y="47.518869" transform="rotate(-0 409.806075 47.518869)">%94.7</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="155.705634" y="170.194521" transform="rotate(-0 155.705634 170.194521)">%58.9</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="308.778189" y="122.847313" transform="rotate(-0 308.778189 122.847313)">%72.7</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="461.850743" y="82.536349" transform="rotate(-0 461.850743 82.536349)">%84.5</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="282.755855" y="17.400781" transform="rotate(-0 282.755855 17.400781)">Tekrara Duyarlı İç İçe Çapraz Doğrulamada Makro F1 Karşılaştırması</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_11">
+     <path d="M 62.726909 201.376797
+L 142.538159 201.376797
+Q 144.138159 201.376797 144.138159 199.776797
+L 144.138159 176.575547
+Q 144.138159 174.975547 142.538159 174.975547
+L 62.726909 174.975547
+Q 61.126909 174.975547 61.126909 176.575547
+L 61.126909 199.776797
+Q 61.126909 201.376797 62.726909 201.376797
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_12">
+     <path d="M 64.326909 184.254297
+L 80.326909 184.254297
+L 80.326909 178.654297
+L 64.326909 178.654297
+z
+" style="fill: #233b50; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #262626" x="86.726909" y="184.254297" transform="rotate(-0 86.726909 184.254297)">Boy/kilo dahil</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 64.326909 196.254922
+L 80.326909 196.254922
+L 80.326909 190.654922
+L 64.326909 190.654922
+z
+" style="fill: #a5793f; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #262626" x="86.726909" y="196.254922" transform="rotate(-0 86.726909 196.254922)">Boy/kilo hariç</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #444444" x="7.2" y="262.529258" transform="rotate(-0 7.2 262.529258)">Duplicate-aware nested CV iç doğrulamasıdır; harici veya klinik doğrulama değildir.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pacc65901b7">
+   <rect x="57.126909" y="27.400781" width="451.257891" height="177.976016"/>
+  </clipPath>
+ </defs>
+</svg>

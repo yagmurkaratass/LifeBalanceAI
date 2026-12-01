@@ -1,0 +1,14 @@
+﻿Gender,NObeyesdad,Count,Percent within gender
+Female,Insufficient_Weight,141,16.926770708283314
+Female,Normal_Weight,113,13.565426170468186
+Female,Obesity_Type_I,121,14.525810324129651
+Female,Obesity_Type_II,2,0.24009603841536614
+Female,Obesity_Type_III,259,31.092436974789916
+Female,Overweight_Level_I,112,13.445378151260504
+Female,Overweight_Level_II,85,10.204081632653061
+Male,Insufficient_Weight,77,9.005847953216374
+Male,Normal_Weight,116,13.567251461988302
+Male,Obesity_Type_I,160,18.71345029239766
+Male,Obesity_Type_II,235,27.485380116959064
+Male,Overweight_Level_I,120,14.035087719298245
+Male,Overweight_Level_II,147,17.192982456140353

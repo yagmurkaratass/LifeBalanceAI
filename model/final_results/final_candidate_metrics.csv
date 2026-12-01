@@ -1,0 +1,5 @@
+﻿Candidate,Role,Feature Count,Accuracy,Macro Precision,Macro Recall,Macro F1,Evaluation Set
+Optimized Logistic Regression - all features,Final candidate selected from training CV,16,0.9598108747044918,0.9588412274926948,0.9593199083346866,0.9589582757166222,"423-row historical holdout; previously observed, not independent"
+Optimized Random Forest - all features,Final candidate selected from training CV,16,0.9432624113475178,0.9432702465390117,0.9410659400807184,0.9419387214138981,"423-row historical holdout; previously observed, not independent"
+Baseline Random Forest - no Height/Weight,Final candidate selected from training CV,14,0.8439716312056738,0.849261806171744,0.8420863482439838,0.8438024318032833,"423-row historical holdout; previously observed, not independent"
+Current application artifact - baseline RF all features,Operational reference; not selected as scientific final model,16,0.9408983451536643,0.9463912610680009,0.9394903673228796,0.9412256328305728,"423-row historical holdout; previously observed, not independent"

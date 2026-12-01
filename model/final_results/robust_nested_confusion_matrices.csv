@@ -1,0 +1,295 @@
+﻿Experiment,Model,Actual,Predicted,Count
+Duplicate-aware - all 16 features,Logistic Regression,Insufficient_Weight,Insufficient_Weight,263
+Duplicate-aware - all 16 features,Logistic Regression,Insufficient_Weight,Normal_Weight,4
+Duplicate-aware - all 16 features,Logistic Regression,Insufficient_Weight,Obesity_Type_I,0
+Duplicate-aware - all 16 features,Logistic Regression,Insufficient_Weight,Obesity_Type_II,0
+Duplicate-aware - all 16 features,Logistic Regression,Insufficient_Weight,Obesity_Type_III,0
+Duplicate-aware - all 16 features,Logistic Regression,Insufficient_Weight,Overweight_Level_I,0
+Duplicate-aware - all 16 features,Logistic Regression,Insufficient_Weight,Overweight_Level_II,0
+Duplicate-aware - all 16 features,Logistic Regression,Normal_Weight,Insufficient_Weight,12
+Duplicate-aware - all 16 features,Logistic Regression,Normal_Weight,Normal_Weight,260
+Duplicate-aware - all 16 features,Logistic Regression,Normal_Weight,Obesity_Type_I,0
+Duplicate-aware - all 16 features,Logistic Regression,Normal_Weight,Obesity_Type_II,0
+Duplicate-aware - all 16 features,Logistic Regression,Normal_Weight,Obesity_Type_III,0
+Duplicate-aware - all 16 features,Logistic Regression,Normal_Weight,Overweight_Level_I,10
+Duplicate-aware - all 16 features,Logistic Regression,Normal_Weight,Overweight_Level_II,0
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_I,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_I,Normal_Weight,0
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_I,Obesity_Type_I,338
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_I,Obesity_Type_II,5
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_I,Obesity_Type_III,3
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_I,Overweight_Level_I,0
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_I,Overweight_Level_II,5
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_II,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_II,Normal_Weight,0
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_II,Obesity_Type_I,2
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_II,Obesity_Type_II,293
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_II,Obesity_Type_III,2
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_II,Overweight_Level_I,0
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_II,Overweight_Level_II,0
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_III,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_III,Normal_Weight,0
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_III,Obesity_Type_I,0
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_III,Obesity_Type_II,2
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_III,Obesity_Type_III,322
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_III,Overweight_Level_I,0
+Duplicate-aware - all 16 features,Logistic Regression,Obesity_Type_III,Overweight_Level_II,0
+Duplicate-aware - all 16 features,Logistic Regression,Overweight_Level_I,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Logistic Regression,Overweight_Level_I,Normal_Weight,9
+Duplicate-aware - all 16 features,Logistic Regression,Overweight_Level_I,Obesity_Type_I,0
+Duplicate-aware - all 16 features,Logistic Regression,Overweight_Level_I,Obesity_Type_II,0
+Duplicate-aware - all 16 features,Logistic Regression,Overweight_Level_I,Obesity_Type_III,0
+Duplicate-aware - all 16 features,Logistic Regression,Overweight_Level_I,Overweight_Level_I,255
+Duplicate-aware - all 16 features,Logistic Regression,Overweight_Level_I,Overweight_Level_II,12
+Duplicate-aware - all 16 features,Logistic Regression,Overweight_Level_II,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Logistic Regression,Overweight_Level_II,Normal_Weight,0
+Duplicate-aware - all 16 features,Logistic Regression,Overweight_Level_II,Obesity_Type_I,2
+Duplicate-aware - all 16 features,Logistic Regression,Overweight_Level_II,Obesity_Type_II,0
+Duplicate-aware - all 16 features,Logistic Regression,Overweight_Level_II,Obesity_Type_III,1
+Duplicate-aware - all 16 features,Logistic Regression,Overweight_Level_II,Overweight_Level_I,11
+Duplicate-aware - all 16 features,Logistic Regression,Overweight_Level_II,Overweight_Level_II,276
+Duplicate-aware - all 16 features,Decision Tree,Insufficient_Weight,Insufficient_Weight,258
+Duplicate-aware - all 16 features,Decision Tree,Insufficient_Weight,Normal_Weight,9
+Duplicate-aware - all 16 features,Decision Tree,Insufficient_Weight,Obesity_Type_I,0
+Duplicate-aware - all 16 features,Decision Tree,Insufficient_Weight,Obesity_Type_II,0
+Duplicate-aware - all 16 features,Decision Tree,Insufficient_Weight,Obesity_Type_III,0
+Duplicate-aware - all 16 features,Decision Tree,Insufficient_Weight,Overweight_Level_I,0
+Duplicate-aware - all 16 features,Decision Tree,Insufficient_Weight,Overweight_Level_II,0
+Duplicate-aware - all 16 features,Decision Tree,Normal_Weight,Insufficient_Weight,10
+Duplicate-aware - all 16 features,Decision Tree,Normal_Weight,Normal_Weight,256
+Duplicate-aware - all 16 features,Decision Tree,Normal_Weight,Obesity_Type_I,0
+Duplicate-aware - all 16 features,Decision Tree,Normal_Weight,Obesity_Type_II,0
+Duplicate-aware - all 16 features,Decision Tree,Normal_Weight,Obesity_Type_III,0
+Duplicate-aware - all 16 features,Decision Tree,Normal_Weight,Overweight_Level_I,14
+Duplicate-aware - all 16 features,Decision Tree,Normal_Weight,Overweight_Level_II,2
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_I,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_I,Normal_Weight,0
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_I,Obesity_Type_I,336
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_I,Obesity_Type_II,8
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_I,Obesity_Type_III,0
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_I,Overweight_Level_I,1
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_I,Overweight_Level_II,6
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_II,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_II,Normal_Weight,0
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_II,Obesity_Type_I,10
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_II,Obesity_Type_II,286
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_II,Obesity_Type_III,1
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_II,Overweight_Level_I,0
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_II,Overweight_Level_II,0
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_III,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_III,Normal_Weight,0
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_III,Obesity_Type_I,0
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_III,Obesity_Type_II,1
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_III,Obesity_Type_III,323
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_III,Overweight_Level_I,0
+Duplicate-aware - all 16 features,Decision Tree,Obesity_Type_III,Overweight_Level_II,0
+Duplicate-aware - all 16 features,Decision Tree,Overweight_Level_I,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Decision Tree,Overweight_Level_I,Normal_Weight,13
+Duplicate-aware - all 16 features,Decision Tree,Overweight_Level_I,Obesity_Type_I,0
+Duplicate-aware - all 16 features,Decision Tree,Overweight_Level_I,Obesity_Type_II,0
+Duplicate-aware - all 16 features,Decision Tree,Overweight_Level_I,Obesity_Type_III,0
+Duplicate-aware - all 16 features,Decision Tree,Overweight_Level_I,Overweight_Level_I,246
+Duplicate-aware - all 16 features,Decision Tree,Overweight_Level_I,Overweight_Level_II,17
+Duplicate-aware - all 16 features,Decision Tree,Overweight_Level_II,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Decision Tree,Overweight_Level_II,Normal_Weight,0
+Duplicate-aware - all 16 features,Decision Tree,Overweight_Level_II,Obesity_Type_I,8
+Duplicate-aware - all 16 features,Decision Tree,Overweight_Level_II,Obesity_Type_II,0
+Duplicate-aware - all 16 features,Decision Tree,Overweight_Level_II,Obesity_Type_III,0
+Duplicate-aware - all 16 features,Decision Tree,Overweight_Level_II,Overweight_Level_I,17
+Duplicate-aware - all 16 features,Decision Tree,Overweight_Level_II,Overweight_Level_II,265
+Duplicate-aware - all 16 features,Random Forest,Insufficient_Weight,Insufficient_Weight,254
+Duplicate-aware - all 16 features,Random Forest,Insufficient_Weight,Normal_Weight,13
+Duplicate-aware - all 16 features,Random Forest,Insufficient_Weight,Obesity_Type_I,0
+Duplicate-aware - all 16 features,Random Forest,Insufficient_Weight,Obesity_Type_II,0
+Duplicate-aware - all 16 features,Random Forest,Insufficient_Weight,Obesity_Type_III,0
+Duplicate-aware - all 16 features,Random Forest,Insufficient_Weight,Overweight_Level_I,0
+Duplicate-aware - all 16 features,Random Forest,Insufficient_Weight,Overweight_Level_II,0
+Duplicate-aware - all 16 features,Random Forest,Normal_Weight,Insufficient_Weight,15
+Duplicate-aware - all 16 features,Random Forest,Normal_Weight,Normal_Weight,248
+Duplicate-aware - all 16 features,Random Forest,Normal_Weight,Obesity_Type_I,0
+Duplicate-aware - all 16 features,Random Forest,Normal_Weight,Obesity_Type_II,0
+Duplicate-aware - all 16 features,Random Forest,Normal_Weight,Obesity_Type_III,0
+Duplicate-aware - all 16 features,Random Forest,Normal_Weight,Overweight_Level_I,18
+Duplicate-aware - all 16 features,Random Forest,Normal_Weight,Overweight_Level_II,1
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_I,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_I,Normal_Weight,0
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_I,Obesity_Type_I,341
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_I,Obesity_Type_II,3
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_I,Obesity_Type_III,0
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_I,Overweight_Level_I,3
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_I,Overweight_Level_II,4
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_II,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_II,Normal_Weight,0
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_II,Obesity_Type_I,6
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_II,Obesity_Type_II,290
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_II,Obesity_Type_III,1
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_II,Overweight_Level_I,0
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_II,Overweight_Level_II,0
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_III,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_III,Normal_Weight,0
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_III,Obesity_Type_I,0
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_III,Obesity_Type_II,1
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_III,Obesity_Type_III,323
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_III,Overweight_Level_I,0
+Duplicate-aware - all 16 features,Random Forest,Obesity_Type_III,Overweight_Level_II,0
+Duplicate-aware - all 16 features,Random Forest,Overweight_Level_I,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Random Forest,Overweight_Level_I,Normal_Weight,11
+Duplicate-aware - all 16 features,Random Forest,Overweight_Level_I,Obesity_Type_I,0
+Duplicate-aware - all 16 features,Random Forest,Overweight_Level_I,Obesity_Type_II,0
+Duplicate-aware - all 16 features,Random Forest,Overweight_Level_I,Obesity_Type_III,0
+Duplicate-aware - all 16 features,Random Forest,Overweight_Level_I,Overweight_Level_I,255
+Duplicate-aware - all 16 features,Random Forest,Overweight_Level_I,Overweight_Level_II,10
+Duplicate-aware - all 16 features,Random Forest,Overweight_Level_II,Insufficient_Weight,0
+Duplicate-aware - all 16 features,Random Forest,Overweight_Level_II,Normal_Weight,0
+Duplicate-aware - all 16 features,Random Forest,Overweight_Level_II,Obesity_Type_I,7
+Duplicate-aware - all 16 features,Random Forest,Overweight_Level_II,Obesity_Type_II,0
+Duplicate-aware - all 16 features,Random Forest,Overweight_Level_II,Obesity_Type_III,0
+Duplicate-aware - all 16 features,Random Forest,Overweight_Level_II,Overweight_Level_I,13
+Duplicate-aware - all 16 features,Random Forest,Overweight_Level_II,Overweight_Level_II,270
+Duplicate-aware - no Height/Weight,Logistic Regression,Insufficient_Weight,Insufficient_Weight,196
+Duplicate-aware - no Height/Weight,Logistic Regression,Insufficient_Weight,Normal_Weight,29
+Duplicate-aware - no Height/Weight,Logistic Regression,Insufficient_Weight,Obesity_Type_I,11
+Duplicate-aware - no Height/Weight,Logistic Regression,Insufficient_Weight,Obesity_Type_II,6
+Duplicate-aware - no Height/Weight,Logistic Regression,Insufficient_Weight,Obesity_Type_III,0
+Duplicate-aware - no Height/Weight,Logistic Regression,Insufficient_Weight,Overweight_Level_I,22
+Duplicate-aware - no Height/Weight,Logistic Regression,Insufficient_Weight,Overweight_Level_II,3
+Duplicate-aware - no Height/Weight,Logistic Regression,Normal_Weight,Insufficient_Weight,80
+Duplicate-aware - no Height/Weight,Logistic Regression,Normal_Weight,Normal_Weight,100
+Duplicate-aware - no Height/Weight,Logistic Regression,Normal_Weight,Obesity_Type_I,17
+Duplicate-aware - no Height/Weight,Logistic Regression,Normal_Weight,Obesity_Type_II,13
+Duplicate-aware - no Height/Weight,Logistic Regression,Normal_Weight,Obesity_Type_III,3
+Duplicate-aware - no Height/Weight,Logistic Regression,Normal_Weight,Overweight_Level_I,44
+Duplicate-aware - no Height/Weight,Logistic Regression,Normal_Weight,Overweight_Level_II,25
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_I,Insufficient_Weight,15
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_I,Normal_Weight,6
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_I,Obesity_Type_I,213
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_I,Obesity_Type_II,66
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_I,Obesity_Type_III,2
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_I,Overweight_Level_I,22
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_I,Overweight_Level_II,27
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_II,Insufficient_Weight,1
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_II,Normal_Weight,1
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_II,Obesity_Type_I,25
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_II,Obesity_Type_II,255
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_II,Obesity_Type_III,0
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_II,Overweight_Level_I,2
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_II,Overweight_Level_II,13
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_III,Insufficient_Weight,1
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_III,Normal_Weight,0
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_III,Obesity_Type_I,0
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_III,Obesity_Type_II,0
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_III,Obesity_Type_III,322
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_III,Overweight_Level_I,0
+Duplicate-aware - no Height/Weight,Logistic Regression,Obesity_Type_III,Overweight_Level_II,1
+Duplicate-aware - no Height/Weight,Logistic Regression,Overweight_Level_I,Insufficient_Weight,10
+Duplicate-aware - no Height/Weight,Logistic Regression,Overweight_Level_I,Normal_Weight,34
+Duplicate-aware - no Height/Weight,Logistic Regression,Overweight_Level_I,Obesity_Type_I,48
+Duplicate-aware - no Height/Weight,Logistic Regression,Overweight_Level_I,Obesity_Type_II,43
+Duplicate-aware - no Height/Weight,Logistic Regression,Overweight_Level_I,Obesity_Type_III,1
+Duplicate-aware - no Height/Weight,Logistic Regression,Overweight_Level_I,Overweight_Level_I,125
+Duplicate-aware - no Height/Weight,Logistic Regression,Overweight_Level_I,Overweight_Level_II,15
+Duplicate-aware - no Height/Weight,Logistic Regression,Overweight_Level_II,Insufficient_Weight,14
+Duplicate-aware - no Height/Weight,Logistic Regression,Overweight_Level_II,Normal_Weight,15
+Duplicate-aware - no Height/Weight,Logistic Regression,Overweight_Level_II,Obesity_Type_I,82
+Duplicate-aware - no Height/Weight,Logistic Regression,Overweight_Level_II,Obesity_Type_II,74
+Duplicate-aware - no Height/Weight,Logistic Regression,Overweight_Level_II,Obesity_Type_III,3
+Duplicate-aware - no Height/Weight,Logistic Regression,Overweight_Level_II,Overweight_Level_I,30
+Duplicate-aware - no Height/Weight,Logistic Regression,Overweight_Level_II,Overweight_Level_II,72
+Duplicate-aware - no Height/Weight,Decision Tree,Insufficient_Weight,Insufficient_Weight,219
+Duplicate-aware - no Height/Weight,Decision Tree,Insufficient_Weight,Normal_Weight,25
+Duplicate-aware - no Height/Weight,Decision Tree,Insufficient_Weight,Obesity_Type_I,6
+Duplicate-aware - no Height/Weight,Decision Tree,Insufficient_Weight,Obesity_Type_II,0
+Duplicate-aware - no Height/Weight,Decision Tree,Insufficient_Weight,Obesity_Type_III,1
+Duplicate-aware - no Height/Weight,Decision Tree,Insufficient_Weight,Overweight_Level_I,9
+Duplicate-aware - no Height/Weight,Decision Tree,Insufficient_Weight,Overweight_Level_II,7
+Duplicate-aware - no Height/Weight,Decision Tree,Normal_Weight,Insufficient_Weight,30
+Duplicate-aware - no Height/Weight,Decision Tree,Normal_Weight,Normal_Weight,175
+Duplicate-aware - no Height/Weight,Decision Tree,Normal_Weight,Obesity_Type_I,19
+Duplicate-aware - no Height/Weight,Decision Tree,Normal_Weight,Obesity_Type_II,4
+Duplicate-aware - no Height/Weight,Decision Tree,Normal_Weight,Obesity_Type_III,0
+Duplicate-aware - no Height/Weight,Decision Tree,Normal_Weight,Overweight_Level_I,23
+Duplicate-aware - no Height/Weight,Decision Tree,Normal_Weight,Overweight_Level_II,31
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_I,Insufficient_Weight,8
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_I,Normal_Weight,21
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_I,Obesity_Type_I,254
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_I,Obesity_Type_II,17
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_I,Obesity_Type_III,0
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_I,Overweight_Level_I,26
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_I,Overweight_Level_II,25
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_II,Insufficient_Weight,1
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_II,Normal_Weight,7
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_II,Obesity_Type_I,12
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_II,Obesity_Type_II,256
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_II,Obesity_Type_III,0
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_II,Overweight_Level_I,6
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_II,Overweight_Level_II,15
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_III,Insufficient_Weight,0
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_III,Normal_Weight,5
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_III,Obesity_Type_I,1
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_III,Obesity_Type_II,0
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_III,Obesity_Type_III,317
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_III,Overweight_Level_I,0
+Duplicate-aware - no Height/Weight,Decision Tree,Obesity_Type_III,Overweight_Level_II,1
+Duplicate-aware - no Height/Weight,Decision Tree,Overweight_Level_I,Insufficient_Weight,18
+Duplicate-aware - no Height/Weight,Decision Tree,Overweight_Level_I,Normal_Weight,46
+Duplicate-aware - no Height/Weight,Decision Tree,Overweight_Level_I,Obesity_Type_I,38
+Duplicate-aware - no Height/Weight,Decision Tree,Overweight_Level_I,Obesity_Type_II,12
+Duplicate-aware - no Height/Weight,Decision Tree,Overweight_Level_I,Obesity_Type_III,1
+Duplicate-aware - no Height/Weight,Decision Tree,Overweight_Level_I,Overweight_Level_I,155
+Duplicate-aware - no Height/Weight,Decision Tree,Overweight_Level_I,Overweight_Level_II,6
+Duplicate-aware - no Height/Weight,Decision Tree,Overweight_Level_II,Insufficient_Weight,9
+Duplicate-aware - no Height/Weight,Decision Tree,Overweight_Level_II,Normal_Weight,40
+Duplicate-aware - no Height/Weight,Decision Tree,Overweight_Level_II,Obesity_Type_I,50
+Duplicate-aware - no Height/Weight,Decision Tree,Overweight_Level_II,Obesity_Type_II,21
+Duplicate-aware - no Height/Weight,Decision Tree,Overweight_Level_II,Obesity_Type_III,0
+Duplicate-aware - no Height/Weight,Decision Tree,Overweight_Level_II,Overweight_Level_I,16
+Duplicate-aware - no Height/Weight,Decision Tree,Overweight_Level_II,Overweight_Level_II,154
+Duplicate-aware - no Height/Weight,Random Forest,Insufficient_Weight,Insufficient_Weight,236
+Duplicate-aware - no Height/Weight,Random Forest,Insufficient_Weight,Normal_Weight,25
+Duplicate-aware - no Height/Weight,Random Forest,Insufficient_Weight,Obesity_Type_I,1
+Duplicate-aware - no Height/Weight,Random Forest,Insufficient_Weight,Obesity_Type_II,0
+Duplicate-aware - no Height/Weight,Random Forest,Insufficient_Weight,Obesity_Type_III,0
+Duplicate-aware - no Height/Weight,Random Forest,Insufficient_Weight,Overweight_Level_I,3
+Duplicate-aware - no Height/Weight,Random Forest,Insufficient_Weight,Overweight_Level_II,2
+Duplicate-aware - no Height/Weight,Random Forest,Normal_Weight,Insufficient_Weight,19
+Duplicate-aware - no Height/Weight,Random Forest,Normal_Weight,Normal_Weight,211
+Duplicate-aware - no Height/Weight,Random Forest,Normal_Weight,Obesity_Type_I,14
+Duplicate-aware - no Height/Weight,Random Forest,Normal_Weight,Obesity_Type_II,2
+Duplicate-aware - no Height/Weight,Random Forest,Normal_Weight,Obesity_Type_III,0
+Duplicate-aware - no Height/Weight,Random Forest,Normal_Weight,Overweight_Level_I,16
+Duplicate-aware - no Height/Weight,Random Forest,Normal_Weight,Overweight_Level_II,20
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_I,Insufficient_Weight,2
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_I,Normal_Weight,15
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_I,Obesity_Type_I,299
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_I,Obesity_Type_II,16
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_I,Obesity_Type_III,2
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_I,Overweight_Level_I,7
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_I,Overweight_Level_II,10
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_II,Insufficient_Weight,0
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_II,Normal_Weight,6
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_II,Obesity_Type_I,1
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_II,Obesity_Type_II,279
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_II,Obesity_Type_III,0
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_II,Overweight_Level_I,0
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_II,Overweight_Level_II,11
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_III,Insufficient_Weight,0
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_III,Normal_Weight,1
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_III,Obesity_Type_I,0
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_III,Obesity_Type_II,0
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_III,Obesity_Type_III,322
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_III,Overweight_Level_I,0
+Duplicate-aware - no Height/Weight,Random Forest,Obesity_Type_III,Overweight_Level_II,1
+Duplicate-aware - no Height/Weight,Random Forest,Overweight_Level_I,Insufficient_Weight,4
+Duplicate-aware - no Height/Weight,Random Forest,Overweight_Level_I,Normal_Weight,37
+Duplicate-aware - no Height/Weight,Random Forest,Overweight_Level_I,Obesity_Type_I,20
+Duplicate-aware - no Height/Weight,Random Forest,Overweight_Level_I,Obesity_Type_II,3
+Duplicate-aware - no Height/Weight,Random Forest,Overweight_Level_I,Obesity_Type_III,0
+Duplicate-aware - no Height/Weight,Random Forest,Overweight_Level_I,Overweight_Level_I,206
+Duplicate-aware - no Height/Weight,Random Forest,Overweight_Level_I,Overweight_Level_II,6
+Duplicate-aware - no Height/Weight,Random Forest,Overweight_Level_II,Insufficient_Weight,2
+Duplicate-aware - no Height/Weight,Random Forest,Overweight_Level_II,Normal_Weight,29
+Duplicate-aware - no Height/Weight,Random Forest,Overweight_Level_II,Obesity_Type_I,17
+Duplicate-aware - no Height/Weight,Random Forest,Overweight_Level_II,Obesity_Type_II,20
+Duplicate-aware - no Height/Weight,Random Forest,Overweight_Level_II,Obesity_Type_III,0
+Duplicate-aware - no Height/Weight,Random Forest,Overweight_Level_II,Overweight_Level_I,6
+Duplicate-aware - no Height/Weight,Random Forest,Overweight_Level_II,Overweight_Level_II,216

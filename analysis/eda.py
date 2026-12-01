@@ -2,19 +2,23 @@
 # LifeBalance AI - Rojda: Keşifsel veri analizi (EDA) - Adım 1
 # Bu dosya veri setini yükler ve temel bilgilerini ekrana yazdırır.
 
+import sys
+from pathlib import Path
+
 import pandas as pd
-from ucimlrepo import fetch_ucirepo
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from model.data_loader import load_dataset
 
 # Tablolar terminalde kesilmesin diye gösterim ayarları
 pd.set_option("display.width", 120)
 pd.set_option("display.max_columns", None)
 
-# 1) Veri setini UCI sitesinden indir (id=544: obezite veri seti)
-veri_seti = fetch_ucirepo(id=544)
+# 1) Yerel UCI 544 kopyasından giriş özelliklerini ve hedefi yükle
+X, y = load_dataset()
 
-# 2) Giriş özellikleri (X) ve hedef sütunu (y) ayrı gelir, birleştiriyoruz
-X = veri_seti.data.features
-y = veri_seti.data.targets
+# 2) Giriş özellikleri (X) ve hedef sütununu birleştir
 df = pd.concat([X, y], axis=1)
 
 print("=== 1. VERİ SETİ BOYUTU ===")

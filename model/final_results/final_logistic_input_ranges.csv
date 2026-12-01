@@ -1,0 +1,9 @@
+﻿Feature,Training Min,Training Max,Inclusive
+Age,14.0,61.0,True
+Height,1.45,1.98,True
+Weight,39.0,173.0,True
+FCVC,1.0,3.0,True
+NCP,1.0,4.0,True
+CH2O,1.0,3.0,True
+FAF,0.0,3.0,True
+TUE,0.0,2.0,True

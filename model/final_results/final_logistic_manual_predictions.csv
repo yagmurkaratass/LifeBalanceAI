@@ -1,0 +1,8 @@
+﻿Weight,Height,BMI,Within Training Weight Range,Prediction
+45,1.7,15.570934256055365,True,Insufficient_Weight
+80,1.7,27.68166089965398,True,Overweight_Level_II
+95,1.7,32.871972318339104,True,Obesity_Type_I
+110,1.7,38.062283737024224,True,Obesity_Type_II
+130,1.7,44.98269896193772,True,Obesity_Type_II
+170,1.7,58.82352941176471,True,Obesity_Type_II
+30,1.7,10.380622837370243,False,REJECTED_OUT_OF_TRAINING_RANGE

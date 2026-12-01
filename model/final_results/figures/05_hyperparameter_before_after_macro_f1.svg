@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="411.015734pt" height="264.078859pt" viewBox="0 0 411.015734 264.078859" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T19:32:08.097605</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 264.078859
+L 411.015734 264.078859
+L 411.015734 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 52.488 207.860859
+L 361.548 207.860859
+L 361.548 21.558281
+L 52.488 21.558281
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="118.105457" y="223.439609" transform="rotate(-0 118.105457 223.439609)">Optimizasyon öncesi</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="295.930543" y="223.439609" transform="rotate(-0 295.930543 223.439609)">Optimizasyon sonrası</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1">
+      <path d="M 52.488 207.860859
+L 361.548 207.860859
+" clip-path="url(#p58d7856d0d)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.75; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="42.988" y="210.899922" transform="rotate(-0 42.988 210.899922)">76%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2">
+      <path d="M 52.488 173.987663
+L 361.548 173.987663
+" clip-path="url(#p58d7856d0d)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.75; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="42.988" y="177.026726" transform="rotate(-0 42.988 177.026726)">78%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3">
+      <path d="M 52.488 140.114467
+L 361.548 140.114467
+" clip-path="url(#p58d7856d0d)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.75; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="42.988" y="143.15353" transform="rotate(-0 42.988 143.15353)">80%</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4">
+      <path d="M 52.488 106.241271
+L 361.548 106.241271
+" clip-path="url(#p58d7856d0d)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.75; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="42.988" y="109.280334" transform="rotate(-0 42.988 109.280334)">82%</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5">
+      <path d="M 52.488 72.368075
+L 361.548 72.368075
+" clip-path="url(#p58d7856d0d)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.75; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="42.988" y="75.407138" transform="rotate(-0 42.988 75.407138)">84%</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6">
+      <path d="M 52.488 38.494879
+L 361.548 38.494879
+" clip-path="url(#p58d7856d0d)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.75; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #262626" x="42.988" y="41.533942" transform="rotate(-0 42.988 41.533942)">86%</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="19.044641" y="114.70957" transform="rotate(-90 19.044641 114.70957)">CV Macro F1</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 66.536182 1495.042308
+L 169.674732 1495.042308
+L 169.674732 77.449055
+L 66.536182 77.449055
+z
+" clip-path="url(#p58d7856d0d)" style="fill: #336b87; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 244.361268 1495.042308
+L 347.499818 1495.042308
+L 347.499818 99.1279
+L 244.361268 99.1279
+z
+" clip-path="url(#p58d7856d0d)" style="fill: #a5793f; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 52.488 207.860859
+L 52.488 21.558281
+" style="fill: none; stroke: #555555; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 52.488 207.860859
+L 361.548 207.860859
+" style="fill: none; stroke: #555555; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="118.105457" y="72.647297" transform="rotate(-0 118.105457 72.647297)">%83.7</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="295.930543" y="94.326142" transform="rotate(-0 295.930543 94.326142)">%82.4</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="207.018" y="147.548145" transform="rotate(-0 207.018 147.548145)">Fark: -1.28 yüzde puan</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #262626" x="207.018" y="15.558281" transform="rotate(-0 207.018 15.558281)">Boy/Kilo Hariç Rastgele Orman: Hiperparametre Optimizasyonu</text>
+   </g>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #444444" x="7.2" y="255.317336" transform="rotate(-0 7.2 255.317336)">Aynı %80 eğitim verisindeki 5 katlı stratified CV sonuçlarıdır. Optimizasyon iyileşme sağlamamıştır.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p58d7856d0d">
+   <rect x="52.488" y="21.558281" width="309.06" height="186.302578"/>
+  </clipPath>
+ </defs>
+</svg>

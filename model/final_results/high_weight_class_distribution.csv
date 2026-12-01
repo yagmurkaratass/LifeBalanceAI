@@ -1,0 +1,17 @@
+﻿Height Scope,Weight Threshold,Class,Count,Percent within threshold,Total matching rows
+All heights,>= 95 kg,Obesity_Type_I,127,19.81279251170047,641
+All heights,>= 95 kg,Obesity_Type_II,236,36.817472698907956,641
+All heights,>= 95 kg,Obesity_Type_III,259,40.40561622464899,641
+All heights,>= 95 kg,Overweight_Level_II,19,2.9641185647425896,641
+All heights,>= 110 kg,Obesity_Type_I,13,3.4031413612565444,382
+All heights,>= 110 kg,Obesity_Type_II,184,48.167539267015705,382
+All heights,>= 110 kg,Obesity_Type_III,185,48.42931937172775,382
+All heights,>= 130 kg,Obesity_Type_III,92,100.0,92
+All heights,>= 150 kg,Obesity_Type_III,17,100.0,17
+Height 1.65-1.75,>= 95 kg,Obesity_Type_I,30,16.94915254237288,177
+Height 1.65-1.75,>= 95 kg,Obesity_Type_II,41,23.163841807909606,177
+Height 1.65-1.75,>= 95 kg,Obesity_Type_III,106,59.887005649717516,177
+Height 1.65-1.75,>= 110 kg,Obesity_Type_II,11,10.576923076923077,104
+Height 1.65-1.75,>= 110 kg,Obesity_Type_III,93,89.42307692307693,104
+Height 1.65-1.75,>= 130 kg,Obesity_Type_III,51,100.0,51
+Height 1.65-1.75,>= 150 kg,Obesity_Type_III,2,100.0,2

@@ -1,0 +1,2 @@
+﻿Model,Artifact,Training Rows,Original Rows,Duplicates Removed,Feature Count,C,Class Weight,Nested CV Accuracy Mean,Nested CV Accuracy Std,Nested CV Macro F1 Mean,Nested CV Macro F1 Std,Artifact Bytes,Reload Predictions Consistent,Evaluation Note
+Logistic Regression,logistic_regression_pipeline.joblib,2087,2111,24,16,100.0,,0.961671,0.0054,0.960422,0.006064,10193,True,Internal validation; not external validation

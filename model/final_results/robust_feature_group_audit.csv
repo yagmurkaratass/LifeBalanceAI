@@ -1,0 +1,5 @@
+﻿Experiment,Stage,Rows,Unique Feature Groups,Duplicate Feature Groups,Rows in Duplicate Groups,Conflicting Target Groups,Rows in Conflicting Groups,Largest Group
+Duplicate-aware - all 16 features,Original data,2111,2087,9,33,0,0,15
+Duplicate-aware - all 16 features,After exact duplicate removal,2087,2087,0,0,0,0,1
+Duplicate-aware - no Height/Weight,Original data,2111,2082,14,43,0,0,15
+Duplicate-aware - no Height/Weight,After exact duplicate removal,2087,2082,5,10,0,0,2

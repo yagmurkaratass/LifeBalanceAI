@@ -1,0 +1,5 @@
+﻿Candidate,Features,CV Accuracy,CV Macro F1,Selection
+Optimized Logistic Regression - all features,All 16,0.9579,0.957,Primary full-feature candidate
+Optimized Random Forest - all features,All 16,0.949,0.9471,Secondary full-feature candidate
+Baseline Random Forest - no Height/Weight,14; Height and Weight excluded,0.8407,0.837,Primary lifestyle-only candidate
+Optimized Random Forest - no Height/Weight,14; Height and Weight excluded,0.8276,0.8242,Not selected; below baseline RF

@@ -1,0 +1,14 @@
+﻿Measure,Value
+Dataset rows,2111
+Duplicate excess rows in full dataset,24
+Rows participating in duplicate groups,33
+Duplicate excess rows in training split,16
+Duplicate excess rows in test split,6
+Shared exact row signatures across train/test,2
+Training rows with exact match in test,14
+Test rows with exact match in training,5
+Shared feature signatures across train/test,2
+Test feature rows with match in training,5
+CV folds containing duplicate overlap,5
+CV validation rows with duplicate in fold training,20
+Unique full-row signatures,2087

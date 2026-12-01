@@ -1,0 +1,3 @@
+﻿Experiment,Recommended Model,Mean Nested Macro F1,Macro F1 Std,Mean Nested Accuracy,Representative Parameters,Note
+Duplicate-aware - all 16 features,Logistic Regression,0.9604222835772223,0.006064457680448087,0.9616708547037968,"{""C"": 100.0, ""class_weight"": null}",Internal duplicate-aware nested validation; not external validation
+Duplicate-aware - no Height/Weight,Random Forest,0.8448785979609118,0.009685522346008724,0.8476357669844985,"{""class_weight"": null, ""max_depth"": 30, ""max_features"": ""log2"", ""min_samples_leaf"": 1, ""min_samples_split"": 2, ""n_estimators"": 100}",Internal duplicate-aware nested validation; not external validation

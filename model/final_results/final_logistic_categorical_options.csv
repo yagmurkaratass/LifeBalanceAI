@@ -1,0 +1,9 @@
+﻿Feature,Allowed Options
+Gender,Female | Male
+family_history_with_overweight,no | yes
+FAVC,no | yes
+CAEC,Always | Frequently | Sometimes | no
+SMOKE,no | yes
+SCC,no | yes
+CALC,Always | Frequently | Sometimes | no
+MTRANS,Automobile | Bike | Motorbike | Public_Transportation | Walking

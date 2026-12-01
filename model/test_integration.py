@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 import pandas as pd
+from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 
@@ -20,6 +21,7 @@ from model.data_loader import load_dataset
 from model import predict as predict_module
 from model.predict import (
     ARTIFACT_PATH,
+    LEGACY_ARTIFACT_PATH,
     get_model_metadata,
     load_saved_pipeline,
     predict_obesity,
@@ -55,6 +57,33 @@ EXPECTED_CATEGORICAL_OPTIONS = {
     "CALC": ["Always", "Frequently", "Sometimes", "no"],
     "MTRANS": ["Automobile", "Bike", "Motorbike", "Public_Transportation", "Walking"],
 }
+EXPECTED_NUMERIC_BOUNDS = {
+    "Age": {"min": 14.0, "max": 61.0},
+    "Height": {"min": 1.45, "max": 1.98},
+    "Weight": {"min": 39.0, "max": 173.0},
+    "FCVC": {"min": 1.0, "max": 3.0},
+    "NCP": {"min": 1.0, "max": 4.0},
+    "CH2O": {"min": 1.0, "max": 3.0},
+    "FAF": {"min": 0.0, "max": 3.0},
+    "TUE": {"min": 0.0, "max": 2.0},
+}
+MANUAL_PROFILE = {
+    "Gender": "Female",
+    "Age": 22,
+    "Height": 1.70,
+    "family_history_with_overweight": "yes",
+    "FAVC": "yes",
+    "FCVC": 2,
+    "NCP": 3,
+    "CAEC": "no",
+    "SMOKE": "no",
+    "CH2O": 2,
+    "SCC": "no",
+    "FAF": 1,
+    "TUE": 1,
+    "CALC": "no",
+    "MTRANS": "Public_Transportation",
+}
 
 
 class ModelIntegrationTests(unittest.TestCase):
@@ -80,6 +109,18 @@ class ModelIntegrationTests(unittest.TestCase):
         self.assertTrue(ARTIFACT_PATH.is_file())
         self.assertIsInstance(self.pipeline, Pipeline)
         self.assertEqual(list(self.pipeline.named_steps), ["preprocessor", "classifier"])
+
+    def test_final_classifier_and_parameters(self) -> None:
+        classifier = self.pipeline.named_steps["classifier"]
+        self.assertIsInstance(classifier, LogisticRegression)
+        self.assertEqual(classifier.C, 100.0)
+        self.assertIsNone(classifier.class_weight)
+        self.assertEqual(classifier.max_iter, 2000)
+        self.assertEqual(classifier.random_state, 42)
+
+    def test_legacy_random_forest_artifact_is_preserved(self) -> None:
+        self.assertTrue(LEGACY_ARTIFACT_PATH.is_file())
+        self.assertNotEqual(ARTIFACT_PATH, LEGACY_ARTIFACT_PATH)
 
     def test_external_module_import(self) -> None:
         command = (
@@ -116,9 +157,18 @@ class ModelIntegrationTests(unittest.TestCase):
             metadata["categorical_features"],
             list(EXPECTED_CATEGORICAL_OPTIONS),
         )
-        self.assertEqual(metadata["training_row_count"], 1688)
+        self.assertEqual(metadata["model_name"], "Logistic Regression")
+        self.assertEqual(metadata["model_status"], "Nihai uygulama modeli")
+        self.assertEqual(metadata["training_row_count"], 2087)
+        self.assertEqual(metadata["original_row_count"], 2111)
+        self.assertEqual(metadata["duplicates_removed"], 24)
         self.assertEqual(metadata["random_state"], 42)
-        self.assertEqual(metadata["test_size"], 0.2)
+        self.assertAlmostEqual(metadata["nested_cv"]["accuracy_mean"], 0.961671)
+        self.assertAlmostEqual(metadata["nested_cv"]["macro_f1_mean"], 0.960422)
+
+    def test_numeric_bounds_metadata(self) -> None:
+        metadata = get_model_metadata()
+        self.assertEqual(metadata["numeric_bounds"], EXPECTED_NUMERIC_BOUNDS)
 
     def test_metadata_categorical_options(self) -> None:
         metadata = get_model_metadata()
@@ -127,8 +177,10 @@ class ModelIntegrationTests(unittest.TestCase):
     def test_metadata_copy_is_isolated(self) -> None:
         metadata = get_model_metadata()
         metadata["categorical_options"]["Gender"].append("Değiştirilmiş")
+        metadata["numeric_bounds"]["Weight"]["min"] = -1
         fresh_metadata = get_model_metadata()
         self.assertEqual(fresh_metadata["categorical_options"]["Gender"], ["Female", "Male"])
+        self.assertEqual(fresh_metadata["numeric_bounds"]["Weight"]["min"], 39.0)
 
     def test_multiple_real_dictionary_predictions(self) -> None:
         valid_classes = set(self.pipeline.named_steps["classifier"].classes_)
@@ -171,6 +223,51 @@ class ModelIntegrationTests(unittest.TestCase):
                 invalid["Age"] = invalid_age
                 with self.assertRaisesRegex(ValueError, "Age.*sayısal"):
                     predict_obesity(invalid)
+
+    def test_numeric_training_boundaries_are_inclusive(self) -> None:
+        sample = self.real_samples.iloc[0].to_dict()
+        for feature, bounds in EXPECTED_NUMERIC_BOUNDS.items():
+            for boundary_name in ["min", "max"]:
+                with self.subTest(feature=feature, boundary=boundary_name):
+                    valid = {**sample, feature: bounds[boundary_name]}
+                    prediction = predict_obesity(valid)
+                    self.assertIn(
+                        prediction,
+                        self.pipeline.named_steps["classifier"].classes_,
+                    )
+
+    def test_numeric_values_outside_training_bounds_are_rejected(self) -> None:
+        sample = self.real_samples.iloc[0].to_dict()
+        for feature, bounds in EXPECTED_NUMERIC_BOUNDS.items():
+            invalid_values = [bounds["min"] - 0.01, bounds["max"] + 0.01]
+            for invalid_value in invalid_values:
+                with self.subTest(feature=feature, value=invalid_value):
+                    invalid = {**sample, feature: invalid_value}
+                    with self.assertRaisesRegex(
+                        ValueError,
+                        f"{feature}.*temiz eğitim aralığında",
+                    ):
+                        predict_obesity(invalid)
+
+    def test_thirty_kg_is_rejected(self) -> None:
+        with self.assertRaisesRegex(ValueError, "Weight.*39.*173"):
+            predict_obesity({**MANUAL_PROFILE, "Weight": 30})
+
+    def test_manual_profile_predictions(self) -> None:
+        expected = {
+            45: "Insufficient_Weight",
+            80: "Overweight_Level_II",
+            95: "Obesity_Type_I",
+            110: "Obesity_Type_II",
+            130: "Obesity_Type_II",
+            170: "Obesity_Type_II",
+        }
+        for weight, expected_prediction in expected.items():
+            with self.subTest(weight=weight):
+                self.assertEqual(
+                    predict_obesity({**MANUAL_PROFILE, "Weight": weight}),
+                    expected_prediction,
+                )
 
     def test_invalid_dataframe_shape_errors(self) -> None:
         invalid_frames = [

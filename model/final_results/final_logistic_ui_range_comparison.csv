@@ -1,0 +1,9 @@
+﻿Feature,Training Min,Training Max,Current UI Min,Current UI Max,UI Allows Below Training,UI Allows Above Training,Ranges Match
+Age,14.0,61.0,14.0,61.0,False,False,True
+Height,1.45,1.98,1.4,2.0,True,True,False
+Weight,39.0,173.0,39.0,173.0,False,False,True
+FCVC,1.0,3.0,1.0,3.0,False,False,True
+NCP,1.0,4.0,1.0,4.0,False,False,True
+CH2O,1.0,3.0,1.0,3.0,False,False,True
+FAF,0.0,3.0,0.0,3.0,False,False,True
+TUE,0.0,2.0,0.0,2.0,False,False,True
