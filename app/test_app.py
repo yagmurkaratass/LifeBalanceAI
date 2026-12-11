@@ -34,13 +34,13 @@ class StreamlitAppTests(unittest.TestCase):
             with self.subTest(page=page):
                 self.open_page(page)
 
-    def test_model_comparison_uses_six_nested_cv_results(self) -> None:
+    def test_model_comparison_uses_nine_nested_cv_results(self) -> None:
         app = self.open_page("Model Karşılaştırma")
         self.assertEqual(len(app.dataframe), 1)
-        self.assertEqual(app.dataframe[0].value.shape[0], 6)
+        self.assertEqual(app.dataframe[0].value.shape[0], 9)
         self.assertEqual(len(app.get("vega_lite_chart")), 2)
-        self.assertIn("Logistic Regression", app.success[0].value)
-        self.assertIn("%96.04", app.success[0].value)
+        self.assertIn("Random Forest", app.success[0].value)
+        self.assertIn("%97.71", app.success[0].value)
 
     def test_prediction_widgets_follow_model_metadata(self) -> None:
         app = self.open_page(PREDICTION_PAGE)
@@ -92,6 +92,17 @@ class StreamlitAppTests(unittest.TestCase):
         self.assertEqual(len(app.error), 1)
         self.assertIn("Kilo 39 ile 173 arasında olmalıdır", app.error[0].value)
         self.assertTrue(app.button[0].disabled)
+
+    def test_unusual_profile_warning_does_not_block_prediction(self) -> None:
+        app = self.open_page(PREDICTION_PAGE)
+        height_widget = next(widget for widget in app.number_input if widget.label == "Boy (metre)")
+        height_widget.set_value(1.98).run(timeout=30)
+        weight_widget = next(widget for widget in app.number_input if widget.label == "Kilo (kg)")
+        weight_widget.set_value(130.0).run(timeout=30)
+        warning_text = " ".join(item.value for item in app.warning)
+        self.assertIn("eğitim verisinin ortak dağılımından uzaktır", warning_text)
+        app.button[0].click().run(timeout=30)
+        self.assertEqual(len(app.success), 1)
 
     def test_validation_error_is_clear_and_stale_result_is_absent(self) -> None:
         with patch("model.predict.predict_obesity", side_effect=ValueError("Geçersiz test girdisi")):

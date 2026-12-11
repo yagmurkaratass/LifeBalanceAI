@@ -1,0 +1,3 @@
+﻿Support Space,Features,Training Leave-One-Out Distance Q95,Training Leave-One-Out Distance Q99,Interpretation
+Full Numeric,Age | Height | Weight | FCVC | NCP | CH2O | FAF | TUE | BMI,1.34498736623882,1.767189273797314,Heuristic empirical support diagnostic; not a probability
+Height Weight,Height | Weight,0.08824680654610971,0.15825903446130857,Heuristic empirical support diagnostic; not a probability

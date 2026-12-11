@@ -1,0 +1,2 @@
+﻿Model,Artifact,Training Rows,Original Rows,Duplicates Removed,External User Inputs,Internal Feature Count,Derived Feature,Nested CV Accuracy Mean,Nested CV Accuracy Std,Nested CV Macro F1 Mean,Nested CV Macro F1 Std,Validation Scope,Full-data Fit Note
+Random Forest,random_forest_bmi_pipeline.joblib,2087,2111,24,16,17,BMI = Weight / Height^2 inside Pipeline,0.977957,0.005957,0.977095,0.005556,Internal nested CV; not external clinical validation,No independent test score for full-data artifact

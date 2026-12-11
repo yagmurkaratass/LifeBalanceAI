@@ -1,0 +1,18 @@
+﻿Position,External Feature,Type,User Supplies
+1,Gender,Categorical,True
+2,Age,Numeric,True
+3,Height,Numeric,True
+4,Weight,Numeric,True
+5,family_history_with_overweight,Categorical,True
+6,FAVC,Categorical,True
+7,FCVC,Numeric,True
+8,NCP,Numeric,True
+9,CAEC,Categorical,True
+10,SMOKE,Categorical,True
+11,CH2O,Numeric,True
+12,SCC,Categorical,True
+13,FAF,Numeric,True
+14,TUE,Numeric,True
+15,CALC,Categorical,True
+16,MTRANS,Categorical,True
+17,BMI,Numeric derived inside Pipeline,False

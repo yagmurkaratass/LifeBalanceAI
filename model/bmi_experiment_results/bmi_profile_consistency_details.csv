@@ -1,0 +1,961 @@
+﻿Model,Lifestyle Profile,Age,Gender,Height,Weight,BMI,BMI Reference,BMI Compatible Classes,Within Clean Training BMI Range,Prediction,BMI Reference Consistent
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_I,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_III,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_III,False
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_I,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_I,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_III,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_III,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Normal_Weight,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_I,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_I,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_I,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Overweight_Level_I,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Overweight_Level_I,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Overweight_Level_I,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Overweight_Level_I,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Overweight_Level_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_I,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_I,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_I,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_I,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_II,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_II,False
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.4,40.0,20.408163265306126,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.4,50.0,25.510204081632658,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Normal_Weight,False
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.4,60.0,30.612244897959187,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.4,70.0,35.71428571428572,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.4,80.0,40.81632653061225,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_I,False
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.4,95.0,48.46938775510205,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_I,False
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.4,110.0,56.122448979591844,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.4,130.0,66.32653061224491,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.4,150.0,76.53061224489797,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.4,170.0,86.73469387755104,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.55,40.0,16.649323621227886,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.55,50.0,20.811654526534856,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.55,60.0,24.97398543184183,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.55,70.0,29.1363163371488,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.55,80.0,33.29864724245577,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.55,95.0,39.54214360041623,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_I,False
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.55,110.0,45.785639958376684,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.55,130.0,54.11030176899063,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.55,150.0,62.43496357960457,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.55,170.0,70.75962539021852,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.7,40.0,13.84083044982699,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.7,50.0,17.301038062283737,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.7,60.0,20.761245674740486,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.7,70.0,24.221453287197235,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.7,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.7,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.7,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.7,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.7,150.0,51.90311418685122,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.7,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,False,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.85,40.0,11.68736303871439,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.85,50.0,14.609203798392986,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.85,60.0,17.531044558071585,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.85,70.0,20.45288531775018,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.85,80.0,23.37472607742878,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.85,95.0,27.757487216946675,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.85,110.0,32.14024835646457,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.85,130.0,37.983929875821765,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.85,150.0,43.827611395178955,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.85,170.0,49.67129291453615,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.98,40.0,10.20304050607081,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.98,50.0,12.753800632588511,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.98,60.0,15.304560759106215,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.98,70.0,17.855320885623918,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.98,80.0,20.40608101214162,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.98,95.0,24.232221201918172,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.98,110.0,28.058361391694724,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.98,150.0,38.26140189776554,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.98,170.0,43.36292215080094,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,2.0,40.0,10.0,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,2.0,50.0,12.5,Yetersiz kilo,Insufficient_Weight,False,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,2.0,60.0,15.0,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,2.0,70.0,17.5,Yetersiz kilo,Insufficient_Weight,True,Insufficient_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,2.0,80.0,20.0,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,2.0,95.0,23.75,Normal kilo,Normal_Weight,True,Normal_Weight,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,2.0,110.0,27.5,Fazla kilolu,Overweight_Level_I|Overweight_Level_II,True,Overweight_Level_II,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,2.0,130.0,32.5,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,2.0,150.0,37.5,Obezite Tip II,Obesity_Type_II,True,Obesity_Type_III,False
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,2.0,170.0,42.5,Obezite Tip III,Obesity_Type_III,True,Obesity_Type_III,True

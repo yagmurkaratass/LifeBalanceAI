@@ -1,0 +1,2 @@
+﻿Priority Candidate,External Input Contract,Nested CV Accuracy,Nested CV Macro F1,Behavioral Caveat,Scientific Caveat,Integration Status
+Random Forest (17 internal features; BMI derived in Pipeline),Existing 16 user inputs,0.9779571558064554,0.9770946064856648,Decision Tree has higher BMI-reference agreement on the systematic grid; agreement is not ground-truth accuracy.,BMI is derived from Height/Weight and closely defines the target; gains do not establish external or clinical validity.,Preparation only; no artifact or application change

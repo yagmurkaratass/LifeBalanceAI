@@ -1,0 +1,2 @@
+﻿Original Rows,Clean Rows,Duplicates Removed,Feature Count,Derived Feature,Outer CV,Inner CV,Search Iterations Per Model Per Fold,Refit Metric,Duplicate Partition Unchanged By BMI,Grouping Features,Scientific Warning
+2111,2087,24,17,BMI = Weight / Height^2,5-fold StratifiedGroupKFold,3-fold StratifiedGroupKFold,"{'Logistic Regression': 6, 'Decision Tree': 6, 'Random Forest': 6}",Macro F1,True,Original 16 features; paired group/fold basis,BMI is derived directly from Height and Weight and closely defines the target; performance gains do not establish clinical validity.

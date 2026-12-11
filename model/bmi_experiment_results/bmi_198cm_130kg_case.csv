@@ -1,0 +1,17 @@
+﻿Model,Lifestyle Profile,Age,Gender,Height,Weight,BMI,BMI Reference,BMI Compatible Classes,Within Clean Training BMI Range,Prediction,BMI Reference Consistent
+Current artifact - Logistic Regression (16 features),Dengeli referans,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_III,False
+Current artifact - Logistic Regression (16 features),Aktif yaşam,30,Male,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Hareketsiz yaşam,35,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Current artifact - Logistic Regression (16 features),Uç profil geçmişi,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Dengeli referans,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_III,False
+Experimental Logistic Regression (17 features with BMI),Aktif yaşam,30,Male,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Experimental Logistic Regression (17 features with BMI),Uç profil geçmişi,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_II,False
+Experimental Decision Tree (17 features with BMI),Dengeli referans,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Aktif yaşam,30,Male,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Decision Tree (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Overweight_Level_II,False
+Experimental Decision Tree (17 features with BMI),Uç profil geçmişi,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Dengeli referans,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Aktif yaşam,30,Male,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Hareketsiz yaşam,35,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True
+Experimental Random Forest (17 features with BMI),Uç profil geçmişi,22,Female,1.98,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,True,Obesity_Type_I,True

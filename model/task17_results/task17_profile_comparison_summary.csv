@@ -1,0 +1,7 @@
+﻿Scope,Model,Profiles,BMI Reference Consistent,BMI Reference Consistency Rate,Large Class Deviations,Large Class Deviation Rate,Mean Prediction Probability,Mean Probability Margin,Interpretation
+All profiles,Random Forest,240,153,0.6375,12,0.05,0.4401267311313628,0.18141819589635416,Behavioral diagnostic only; not classification accuracy or clinical validity
+All profiles,Decision Tree,240,195,0.8125,0,0.0,0.9791666666666666,0.9583333333333334,Behavioral diagnostic only; not classification accuracy or clinical validity
+Within empirical support,Random Forest,35,31,0.8857142857142857,0,0.0,0.5332955400783973,0.2824239205538362,Behavioral diagnostic only; not classification accuracy or clinical validity
+Within empirical support,Decision Tree,35,33,0.9428571428571428,0,0.0,1.0,1.0,Behavioral diagnostic only; not classification accuracy or clinical validity
+Unusual or far,Random Forest,205,122,0.5951219512195122,12,0.05853658536585366,0.4242198613111374,0.16417331607678406,Behavioral diagnostic only; not classification accuracy or clinical validity
+Unusual or far,Decision Tree,205,162,0.7902439024390244,0,0.0,0.975609756097561,0.9512195121951219,Behavioral diagnostic only; not classification accuracy or clinical validity

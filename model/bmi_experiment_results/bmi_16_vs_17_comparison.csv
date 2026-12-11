@@ -1,0 +1,7 @@
+﻿Experiment,Model,Mean Accuracy,Accuracy Std,Mean Macro F1,Macro F1 Std,Accuracy Difference vs Same 16-Feature Model,Macro F1 Difference vs Same 16-Feature Model,Validation Scope
+Duplicate-aware - all 16 features,Decision Tree,0.9439468520877078,0.012318334813641411,0.9424286482175962,0.012936007430615121,0.0,0.0,Internal nested CV; not external clinical validation
+Duplicate-aware - all 16 features,Logistic Regression,0.9616708547037968,0.0054399359636120755,0.9604222835772223,0.006064457680448087,0.0,0.0,Internal nested CV; not external clinical validation
+Duplicate-aware - all 16 features,Random Forest,0.9492145996121761,0.010948855126231557,0.9471906407348802,0.01137649524368949,0.0,0.0,Internal nested CV; not external clinical validation
+Duplicate-aware - all 16 features + BMI,Decision Tree,0.9731724668112399,0.00699011908830056,0.9729503106886577,0.00734195335104662,0.029225614723532134,0.030521662471061473,Internal nested CV; not external clinical validation
+Duplicate-aware - all 16 features + BMI,Logistic Regression,0.966942044450564,0.0062983099341155065,0.9656609023774596,0.007026722908946516,0.005271189746767213,0.005238618800237349,Internal nested CV; not external clinical validation
+Duplicate-aware - all 16 features + BMI,Random Forest,0.9779571558064554,0.005957197952993875,0.9770946064856648,0.005555837849948587,0.028742556194279234,0.029903965750784578,Internal nested CV; not external clinical validation

@@ -1,0 +1,3 @@
+﻿Support Space,Features,Training Rows,Leave-One-Out Distance Q95,Leave-One-Out Distance Q99,Usage
+full_numeric,Age | Height | Weight | FCVC | NCP | CH2O | FAF | TUE | BMI,2087,1.34498736623882,1.767189273797314,Informational distribution support warning; never changes prediction
+height_weight,Height | Weight,2087,0.08824680654610971,0.15825903446130857,Informational distribution support warning; never changes prediction

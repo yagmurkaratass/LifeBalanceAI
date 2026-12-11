@@ -1,0 +1,11 @@
+﻿Case,Lifestyle,Gender,Age,Height,family_history_with_overweight,FAVC,FCVC,NCP,CAEC,SMOKE,CH2O,SCC,FAF,TUE,CALC,MTRANS,Weight,BMI,BMI Reference,Prediction,Interpretation
+Historical 1.70m / 45kg,Uç profil geçmişi,Female,22,1.7,yes,yes,2.0,3.0,no,no,2.0,no,1.0,1.0,no,Public_Transportation,45.0,15.570934256055365,Yetersiz kilo,Insufficient_Weight,Behavior check; not independent accuracy
+Historical 1.70m / 80kg,Uç profil geçmişi,Female,22,1.7,yes,yes,2.0,3.0,no,no,2.0,no,1.0,1.0,no,Public_Transportation,80.0,27.68166089965398,Fazla kilolu,Overweight_Level_II,Behavior check; not independent accuracy
+Historical 1.70m / 95kg,Uç profil geçmişi,Female,22,1.7,yes,yes,2.0,3.0,no,no,2.0,no,1.0,1.0,no,Public_Transportation,95.0,32.871972318339104,Obezite Tip I,Obesity_Type_I,Behavior check; not independent accuracy
+Historical 1.70m / 110kg,Uç profil geçmişi,Female,22,1.7,yes,yes,2.0,3.0,no,no,2.0,no,1.0,1.0,no,Public_Transportation,110.0,38.062283737024224,Obezite Tip II,Obesity_Type_III,Behavior check; not independent accuracy
+Historical 1.70m / 130kg,Uç profil geçmişi,Female,22,1.7,yes,yes,2.0,3.0,no,no,2.0,no,1.0,1.0,no,Public_Transportation,130.0,44.98269896193772,Obezite Tip III,Obesity_Type_III,Behavior check; not independent accuracy
+Historical 1.70m / 170kg,Uç profil geçmişi,Female,22,1.7,yes,yes,2.0,3.0,no,no,2.0,no,1.0,1.0,no,Public_Transportation,170.0,58.82352941176471,Obezite Tip III,Obesity_Type_III,Behavior check; not independent accuracy
+Reported 1.98m / 130kg,Dengeli referans,Female,22,1.98,yes,yes,2.0,3.0,Sometimes,no,2.0,no,1.0,1.0,Sometimes,Public_Transportation,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,Behavior check; not independent accuracy
+Reported 1.98m / 130kg,Aktif yaşam,Male,30,1.98,no,no,3.0,3.0,no,no,3.0,yes,3.0,0.0,no,Walking,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,Behavior check; not independent accuracy
+Reported 1.98m / 130kg,Hareketsiz yaşam,Female,35,1.98,yes,yes,1.0,4.0,Always,no,1.0,no,0.0,2.0,Frequently,Automobile,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,Behavior check; not independent accuracy
+Reported 1.98m / 130kg,Uç profil geçmişi,Female,22,1.98,yes,yes,2.0,3.0,no,no,2.0,no,1.0,1.0,no,Public_Transportation,130.0,33.15988164473013,Obezite Tip I,Obesity_Type_I,Behavior check; not independent accuracy

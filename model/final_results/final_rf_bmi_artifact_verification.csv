@@ -1,0 +1,2 @@
+﻿Compared Rows,Predictions Identical Before And After Reload,Artifact Bytes,Artifact SHA-256,Artifact Path,Pipeline Steps
+2087,True,3234272,441f7d6cf74a2d0306dd1a8510e5983e29ade1c6a1f05e4ced32799636a64bf3,model/artifacts/random_forest_bmi_pipeline.joblib,bmi_feature | preprocessor | classifier

@@ -20,10 +20,13 @@ except ImportError:
 ARTIFACT_PATH = (
     Path(__file__).resolve().parent
     / "artifacts"
-    / "logistic_regression_pipeline.joblib"
+    / "random_forest_bmi_pipeline.joblib"
 )
 LEGACY_ARTIFACT_PATH = (
     Path(__file__).resolve().parent / "artifacts" / "random_forest_pipeline.joblib"
+)
+PREVIOUS_LOGISTIC_ARTIFACT_PATH = (
+    Path(__file__).resolve().parent / "artifacts" / "logistic_regression_pipeline.joblib"
 )
 _loaded_pipeline: Pipeline | None = None
 
@@ -55,6 +58,15 @@ def get_model_metadata() -> dict[str, Any]:
     """Streamlit formunu oluşturmak için modelin giriş şemasını döndürür."""
     pipeline = load_saved_pipeline()
     return deepcopy(pipeline.model_metadata_)
+
+
+def _nearest_distance(values: np.ndarray, reference: dict[str, Any]) -> float:
+    """Standartlaştırılmış tek profil ile eğitim referansı arasındaki en kısa uzaklık."""
+    mean = np.asarray(reference["mean"], dtype=float)
+    scale = np.asarray(reference["scale"], dtype=float)
+    training_scaled = np.asarray(reference["training_scaled"], dtype=float)
+    scaled = (values.astype(float) - mean) / scale
+    return float(np.linalg.norm(training_scaled - scaled, axis=1).min())
 
 
 def _prepare_input(
@@ -118,6 +130,59 @@ def predict_obesity(input_data: Mapping[str, Any] | pd.DataFrame) -> str:
     pipeline = load_saved_pipeline()
     prepared_input = _prepare_input(input_data, pipeline.model_metadata_)
     return str(pipeline.predict(prepared_input)[0])
+
+
+def assess_profile_support(
+    input_data: Mapping[str, Any] | pd.DataFrame,
+) -> dict[str, Any]:
+    """Profilin eğitim dağılımı desteğini bilgi amaçlı değerlendirir.
+
+    Bu sonuç model tahminini değiştirmez ve klinik risk/olasılık değildir.
+    """
+    pipeline = load_saved_pipeline()
+    prepared = _prepare_input(input_data, pipeline.model_metadata_)
+    if not hasattr(pipeline, "support_reference_"):
+        raise ValueError("Artifact dağılım desteği referansını içermiyor.")
+    internal = pipeline.named_steps["bmi_feature"].transform(prepared)
+    reference = pipeline.support_reference_
+
+    distances: dict[str, float] = {}
+    far = False
+    unusual = False
+    for name in ["full_numeric", "height_weight"]:
+        support = reference[name]
+        values = internal.loc[0, support["features"]].to_numpy(dtype=float)
+        distance = _nearest_distance(values, support)
+        distances[name] = distance
+        far = far or distance > float(support["q99"])
+        unusual = unusual or distance > float(support["q95"])
+
+    bmi = float(internal.at[0, "BMI"])
+    within_bmi_range = float(reference["bmi_min"]) <= bmi <= float(reference["bmi_max"])
+    far = far or not within_bmi_range
+
+    categorical_features = reference["categorical_features"]
+    category_key = tuple(str(prepared.at[0, name]) for name in categorical_features)
+    categorical_count = int(reference["categorical_counts"].get(category_key, 0))
+    if far:
+        status = "far"
+    elif unusual:
+        status = "unusual"
+    else:
+        status = "supported"
+    return {
+        "status": status,
+        "bmi": bmi,
+        "within_training_bmi_range": within_bmi_range,
+        "full_numeric_distance": distances["full_numeric"],
+        "height_weight_distance": distances["height_weight"],
+        "exact_categorical_profile_training_count": categorical_count,
+        "changes_prediction": False,
+        "interpretation": (
+            "Informational training-distribution support diagnostic; "
+            "not classification accuracy, probability, clinical certainty, or health risk."
+        ),
+    }
 
 
 def _run_prediction_test() -> None:

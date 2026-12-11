@@ -1,0 +1,9 @@
+﻿Parameter,Value
+class_weight,balanced
+max_depth,10
+max_features,log2
+min_samples_leaf,1
+min_samples_split,5
+n_estimators,100
+random_state,42
+n_jobs,1

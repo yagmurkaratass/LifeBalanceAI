@@ -1,14 +1,17 @@
 """Kaydedilmiş model ile tahmin katmanının entegrasyon testleri."""
 
+import hashlib
 import os
 import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
+import joblib
 import pandas as pd
-from sklearn.linear_model import LogisticRegression
+from sklearn.ensemble import RandomForestClassifier
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 
@@ -18,10 +21,14 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from model.data_loader import load_dataset
+from model.feature_engineering import BMIAdder
+from model.bmi_feature_experiment import LIFESTYLE_PROFILES
 from model import predict as predict_module
 from model.predict import (
     ARTIFACT_PATH,
     LEGACY_ARTIFACT_PATH,
+    PREVIOUS_LOGISTIC_ARTIFACT_PATH,
+    assess_profile_support,
     get_model_metadata,
     load_saved_pipeline,
     predict_obesity,
@@ -108,25 +115,66 @@ class ModelIntegrationTests(unittest.TestCase):
         self.assertTrue(ARTIFACT_PATH.is_absolute())
         self.assertTrue(ARTIFACT_PATH.is_file())
         self.assertIsInstance(self.pipeline, Pipeline)
-        self.assertEqual(list(self.pipeline.named_steps), ["preprocessor", "classifier"])
+        self.assertEqual(
+            list(self.pipeline.named_steps),
+            ["bmi_feature", "preprocessor", "classifier"],
+        )
 
     def test_final_classifier_and_parameters(self) -> None:
         classifier = self.pipeline.named_steps["classifier"]
-        self.assertIsInstance(classifier, LogisticRegression)
-        self.assertEqual(classifier.C, 100.0)
-        self.assertIsNone(classifier.class_weight)
-        self.assertEqual(classifier.max_iter, 2000)
+        self.assertIsInstance(classifier, RandomForestClassifier)
+        self.assertEqual(classifier.n_estimators, 100)
+        self.assertEqual(classifier.max_depth, 10)
+        self.assertEqual(classifier.max_features, "log2")
+        self.assertEqual(classifier.min_samples_leaf, 1)
+        self.assertEqual(classifier.min_samples_split, 5)
+        self.assertEqual(classifier.class_weight, "balanced")
         self.assertEqual(classifier.random_state, 42)
 
     def test_legacy_random_forest_artifact_is_preserved(self) -> None:
         self.assertTrue(LEGACY_ARTIFACT_PATH.is_file())
+        self.assertTrue(PREVIOUS_LOGISTIC_ARTIFACT_PATH.is_file())
         self.assertNotEqual(ARTIFACT_PATH, LEGACY_ARTIFACT_PATH)
+        self.assertNotEqual(ARTIFACT_PATH, PREVIOUS_LOGISTIC_ARTIFACT_PATH)
+        expected_hashes = {
+            LEGACY_ARTIFACT_PATH: "57998695c038fbd5d318fdf87b94c93c6b847f812a79d6768330d606bced7c0c",
+            PREVIOUS_LOGISTIC_ARTIFACT_PATH: "cfabdac634256ec2feb56ac8e7c47d7daf2aa555d54fab4a3f0d9dd8d563b6bd",
+        }
+        for path, expected_hash in expected_hashes.items():
+            with self.subTest(path=path.name):
+                self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), expected_hash)
 
     def test_external_module_import(self) -> None:
         command = (
             "from model.predict import get_model_metadata, predict_obesity; "
             "assert callable(predict_obesity); "
             "assert len(get_model_metadata()['feature_names']) == 16"
+        )
+        result = subprocess.run(
+            [sys.executable, "-c", command],
+            cwd=PROJECT_ROOT,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_local_dataset_loads_when_network_is_unavailable(self) -> None:
+        with patch(
+            "model.data_loader.fetch_ucirepo",
+            side_effect=RuntimeError("Ağ kullanılamıyor"),
+        ):
+            X, targets = load_dataset()
+        self.assertEqual(X.shape, (2111, 16))
+        self.assertEqual(targets.shape, (2111, 1))
+
+    def test_artifact_loads_and_predicts_in_fresh_python_process(self) -> None:
+        command = (
+            "from model.predict import load_saved_pipeline; "
+            "from model.data_loader import load_dataset; "
+            "p=load_saved_pipeline(); X,_=load_dataset(); "
+            "assert list(p.named_steps)==['bmi_feature','preprocessor','classifier']; "
+            "assert len(p.predict(X.iloc[:2]))==2"
         )
         result = subprocess.run(
             [sys.executable, "-c", command],
@@ -157,14 +205,16 @@ class ModelIntegrationTests(unittest.TestCase):
             metadata["categorical_features"],
             list(EXPECTED_CATEGORICAL_OPTIONS),
         )
-        self.assertEqual(metadata["model_name"], "Logistic Regression")
+        self.assertEqual(metadata["model_name"], "Random Forest")
         self.assertEqual(metadata["model_status"], "Nihai uygulama modeli")
         self.assertEqual(metadata["training_row_count"], 2087)
         self.assertEqual(metadata["original_row_count"], 2111)
         self.assertEqual(metadata["duplicates_removed"], 24)
         self.assertEqual(metadata["random_state"], 42)
-        self.assertAlmostEqual(metadata["nested_cv"]["accuracy_mean"], 0.961671)
-        self.assertAlmostEqual(metadata["nested_cv"]["macro_f1_mean"], 0.960422)
+        self.assertEqual(metadata["external_feature_names"], EXPECTED_FEATURES)
+        self.assertEqual(metadata["internal_feature_names"], [*EXPECTED_FEATURES, "BMI"])
+        self.assertAlmostEqual(metadata["nested_cv"]["accuracy_mean"], 0.977957)
+        self.assertAlmostEqual(metadata["nested_cv"]["macro_f1_mean"], 0.977095)
 
     def test_numeric_bounds_metadata(self) -> None:
         metadata = get_model_metadata()
@@ -197,6 +247,30 @@ class ModelIntegrationTests(unittest.TestCase):
             for index in self.real_samples.index
         ]
         self.assertEqual(wrapped_predictions, direct_predictions.tolist())
+
+    def test_artifact_reload_predictions_are_identical(self) -> None:
+        reloaded = joblib.load(ARTIFACT_PATH)
+        self.assertEqual(
+            self.pipeline.predict(self.real_samples).tolist(),
+            reloaded.predict(self.real_samples).tolist(),
+        )
+
+    def test_bmi_adder_calculates_feature_without_changing_inputs(self) -> None:
+        sample = self.real_samples.iloc[[0]].copy()
+        original_columns = sample.columns.tolist()
+        transformed = BMIAdder().fit_transform(sample)
+        expected_bmi = sample.iloc[0]["Weight"] / sample.iloc[0]["Height"] ** 2
+        self.assertEqual(sample.columns.tolist(), original_columns)
+        self.assertEqual(transformed.columns.tolist(), [*original_columns, "BMI"])
+        self.assertAlmostEqual(transformed.iloc[0]["BMI"], expected_bmi)
+
+    def test_bmi_adder_rejects_invalid_inputs(self) -> None:
+        with self.assertRaisesRegex(ValueError, "eksik sütunlar: Height"):
+            BMIAdder().fit_transform(self.real_samples.drop(columns=["Height"]))
+        invalid = self.real_samples.iloc[[0]].copy()
+        invalid["Height"] = 0
+        with self.assertRaisesRegex(ValueError, "sıfırdan büyük"):
+            BMIAdder().fit_transform(invalid)
 
     def test_dictionary_and_dataframe_predictions_are_consistent(self) -> None:
         sample = self.real_samples.iloc[[0]]
@@ -258,9 +332,9 @@ class ModelIntegrationTests(unittest.TestCase):
             45: "Insufficient_Weight",
             80: "Overweight_Level_II",
             95: "Obesity_Type_I",
-            110: "Obesity_Type_II",
-            130: "Obesity_Type_II",
-            170: "Obesity_Type_II",
+            110: "Obesity_Type_III",
+            130: "Obesity_Type_III",
+            170: "Obesity_Type_III",
         }
         for weight, expected_prediction in expected.items():
             with self.subTest(weight=weight):
@@ -268,6 +342,26 @@ class ModelIntegrationTests(unittest.TestCase):
                     predict_obesity({**MANUAL_PROFILE, "Weight": weight}),
                     expected_prediction,
                 )
+
+    def test_reported_198m_130kg_profiles(self) -> None:
+        for lifestyle_name, lifestyle in LIFESTYLE_PROFILES.items():
+            with self.subTest(lifestyle=lifestyle_name):
+                profile = {**lifestyle, "Height": 1.98, "Weight": 130.0}
+                self.assertEqual(predict_obesity(profile), "Obesity_Type_I")
+
+    def test_support_diagnostic_never_changes_prediction(self) -> None:
+        profile = {
+            **LIFESTYLE_PROFILES["Dengeli referans"],
+            "Height": 1.98,
+            "Weight": 130.0,
+        }
+        prediction_before = predict_obesity(profile)
+        support = assess_profile_support(profile)
+        prediction_after = predict_obesity(profile)
+        self.assertEqual(prediction_before, prediction_after)
+        self.assertFalse(support["changes_prediction"])
+        self.assertIn(support["status"], {"supported", "unusual", "far"})
+        self.assertAlmostEqual(support["bmi"], 130 / 1.98**2)
 
     def test_invalid_dataframe_shape_errors(self) -> None:
         invalid_frames = [
